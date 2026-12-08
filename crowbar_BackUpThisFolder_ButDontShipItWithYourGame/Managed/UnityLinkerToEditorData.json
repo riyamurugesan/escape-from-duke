@@ -1185,7 +1185,9 @@
           },
           {
             "name": "MeshCollider",
-            "scenes": [],
+            "scenes": [
+              "Assets/Scenes/KUNZ.unity"
+            ],
             "dependencyType": 0,
             "icon": null
           },

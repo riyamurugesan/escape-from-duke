@@ -559,7 +559,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 124480
+// Method Definition Index: 124482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Mic_get_Logger_m96E7A70A590ADFED26D60BFD2B39CD574D7EDD94 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -568,7 +568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Mic_get_Logger_m96E7A70A590ADF
 		return L_0;
 	}
 }
-// Method Definition Index: 124481
+// Method Definition Index: 124483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* Mic_get_Clip_m66A7E9F2B7CEDE88599418093377B842E38581A0 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -577,7 +577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D
 		return L_0;
 	}
 }
-// Method Definition Index: 124482
+// Method Definition Index: 124484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Mic_get_ClipPosition_m8138DF93714FC59F5F0BBFA140F62930C33E3D12 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -589,7 +589,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Mic_get_ClipPosition_m8138DF93714FC59
 		return L_1;
 	}
 }
-// Method Definition Index: 124483
+// Method Definition Index: 124485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Mic_get_CanActivateAudio_m3BD79F31FA24BC5B59B5CE7432FF20D1589A712C (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -597,7 +597,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Mic_get_CanActivateAudio_m3BD79F31FA24BC
 		return (bool)1;
 	}
 }
-// Method Definition Index: 124484
+// Method Definition Index: 124486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Mic_get_ActivateOnEnable_m5ACC345F509EB01A11E6B3C3465262E532D6A9BD (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -606,7 +606,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Mic_get_ActivateOnEnable_m5ACC345F509EB0
 		return L_0;
 	}
 }
-// Method Definition Index: 124485
+// Method Definition Index: 124487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Mic_get_AudioSampleRate_mF52B27F392194029DFF0A3D103F2B84EEFFB49A7 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -615,7 +615,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Mic_get_AudioSampleRate_mF52B27F39219
 		return L_0;
 	}
 }
-// Method Definition Index: 124486
+// Method Definition Index: 124488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_SetAudioSampleRate_m8B3403F90D1AE7E5920265445474623CDAACC655 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, int32_t ___0_newSampleRate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -659,7 +659,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 124487
+// Method Definition Index: 124489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Mic_HandleActivation_mF9E0DD6BBA56FB59A9A459DC4463DACA286A44C5 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -679,7 +679,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Mic_HandleActivation_mF9E0DD6B
 		return L_1;
 	}
 }
-// Method Definition Index: 124488
+// Method Definition Index: 124490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_StartMicrophone_m77A63B3455FBED5488BB40D36D4D6C8C14D43360 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -758,7 +758,7 @@ IL_0089:
 		return;
 	}
 }
-// Method Definition Index: 124489
+// Method Definition Index: 124491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_HandleDeactivation_m9E8D935E6BE9C1F4101ABB5A74F34A964359D64D (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -767,7 +767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_HandleDeactivation_m9E8D935E6BE9C1F4
 		return;
 	}
 }
-// Method Definition Index: 124490
+// Method Definition Index: 124492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_StopMicrophone_m4EA9741BFBE65E65BC4521513918A56CAC76CCC9 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -842,7 +842,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 124491
+// Method Definition Index: 124493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* Mic_get_Devices_m5EB1323E49A3EA4B4038112E79EE7E11CA2599AA (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -881,7 +881,7 @@ IL_001b:
 		return L_3;
 	}
 }
-// Method Definition Index: 124492
+// Method Definition Index: 124494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Mic_get_CurrentDeviceIndex_m7E82A371F1F57ED87300016E630814060A1C040C (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -890,7 +890,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Mic_get_CurrentDeviceIndex_m7E82A371F
 		return L_0;
 	}
 }
-// Method Definition Index: 124493
+// Method Definition Index: 124495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_set_CurrentDeviceIndex_mBE12F013AA9E4960005FA3E555C91F59EFBAB01E (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -900,7 +900,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_set_CurrentDeviceIndex_mBE12F013AA9E
 		return;
 	}
 }
-// Method Definition Index: 124494
+// Method Definition Index: 124496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Mic_get_CurrentDeviceName_m0C4E300B4CC13A635903C60622DB6F291F299C91 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -956,7 +956,7 @@ IL_002a:
 		return L_8;
 	}
 }
-// Method Definition Index: 124495
+// Method Definition Index: 124497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_RefreshMicDevices_m132BFED58C51905648DF930AC9CBEBBBADF3BA24 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1004,7 +1004,7 @@ IL_0028:
 		return;
 	}
 }
-// Method Definition Index: 124496
+// Method Definition Index: 124498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_ChangeMicDevice_m911AE490941AA319736F3C060AEE38A40FCB8507 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1016,7 +1016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_ChangeMicDevice_m911AE490941AA319736
 		return;
 	}
 }
-// Method Definition Index: 124497
+// Method Definition Index: 124499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* Mic_MicrophoneStart_m6211E8C752FE68073493B0F21AF82666F9D05620 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, String_t* ___0_deviceName, bool ___1_loop, int32_t ___2_lengthSeconds, int32_t ___3_frequency, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1030,7 +1030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D
 		return L_4;
 	}
 }
-// Method Definition Index: 124498
+// Method Definition Index: 124500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_MicrophoneEnd_mEB5CFC23D304AEA54BE73530C827C8AEB39061EA (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, String_t* ___0_deviceName, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1040,7 +1040,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic_MicrophoneEnd_mEB5CFC23D304AEA54BE73
 		return;
 	}
 }
-// Method Definition Index: 124499
+// Method Definition Index: 124501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Mic_MicrophoneIsRecording_m7C74D5CD1AB2CD2823F9DE61569918BA7DD1A87E (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, String_t* ___0_device, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1065,7 +1065,7 @@ IL_000f:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 124500
+// Method Definition Index: 124502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* Mic_MicrophoneGetDevices_mD7854A2C49C54E334D86D1EB1527CED25DEF7D6E (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1075,7 +1075,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F
 		return L_0;
 	}
 }
-// Method Definition Index: 124501
+// Method Definition Index: 124503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Mic_MicrophoneGetPosition_m472553E27CC1DE60E108FBADC80A304D1BB2B652 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, String_t* ___0_device, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1086,7 +1086,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Mic_MicrophoneGetPosition_m472553E27C
 		return L_1;
 	}
 }
-// Method Definition Index: 124502
+// Method Definition Index: 124504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic__ctor_m43EC686B38CDE093B94D0AD1AA5F2F592D96CA75 (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1129,7 +1129,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mic__ctor_m43EC686B38CDE093B94D0AD1AA5F2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 124503
+// Method Definition Index: 124505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleActivationU3Ed__20__ctor_m06C0A4EC110988C962E7A3E874CA8AAD1ED6AA56 (U3CHandleActivationU3Ed__20_tBA9F78AD3BE62F55298E5E5640268780FCB71FF3* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1140,7 +1140,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleActivationU3Ed__20__ctor_m06C0A
 		return;
 	}
 }
-// Method Definition Index: 124504
+// Method Definition Index: 124506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleActivationU3Ed__20_System_IDisposable_Dispose_m9A14CA2E3017EDB8C216C1F9859736CB2CB45329 (U3CHandleActivationU3Ed__20_tBA9F78AD3BE62F55298E5E5640268780FCB71FF3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1148,7 +1148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleActivationU3Ed__20_System_IDisp
 		return;
 	}
 }
-// Method Definition Index: 124505
+// Method Definition Index: 124507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CHandleActivationU3Ed__20_MoveNext_m1D00E774535F956FF8D963B1759E4F297E5E1BC2 (U3CHandleActivationU3Ed__20_tBA9F78AD3BE62F55298E5E5640268780FCB71FF3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1379,7 +1379,7 @@ IL_0133:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 124506
+// Method Definition Index: 124508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CHandleActivationU3Ed__20_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m264A9A20428381A5BB237752248446FF905C9696 (U3CHandleActivationU3Ed__20_tBA9F78AD3BE62F55298E5E5640268780FCB71FF3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1388,7 +1388,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CHandleActivationU3Ed__20_Sy
 		return L_0;
 	}
 }
-// Method Definition Index: 124507
+// Method Definition Index: 124509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleActivationU3Ed__20_System_Collections_IEnumerator_Reset_mE72B29B765422F39FB794C919A27CC562F3FE71D (U3CHandleActivationU3Ed__20_tBA9F78AD3BE62F55298E5E5640268780FCB71FF3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1398,7 +1398,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHandleActivationU3Ed__20_System_Colle
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CHandleActivationU3Ed__20_System_Collections_IEnumerator_Reset_mE72B29B765422F39FB794C919A27CC562F3FE71D_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 124508
+// Method Definition Index: 124510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CHandleActivationU3Ed__20_System_Collections_IEnumerator_get_Current_m8FED0ED6F86998BABB0516AAF832A25433CAEE0C (U3CHandleActivationU3Ed__20_tBA9F78AD3BE62F55298E5E5640268780FCB71FF3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1410,7 +1410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CHandleActivationU3Ed__20_Sy
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 123842
+// Method Definition Index: 123844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BaseAudioClipInput_get_ActivationState_m30FB9E5B2C85C0D33F68E7EA2503E8E04B9D19FF_inline (BaseAudioClipInput_tA1FDC3EAAB9ED64A372853185676BB561C1D3B90* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1419,7 +1419,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BaseAudioClipInput_get_Ac
 		return L_0;
 	}
 }
-// Method Definition Index: 64322
+// Method Definition Index: 64321
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1442,7 +1442,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 124480
+// Method Definition Index: 124482
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Mic_get_Logger_m96E7A70A590ADFED26D60BFD2B39CD574D7EDD94_inline (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1451,7 +1451,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Mic_get_Logger_m96
 		return L_0;
 	}
 }
-// Method Definition Index: 124492
+// Method Definition Index: 124494
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mic_get_CurrentDeviceIndex_m7E82A371F1F57ED87300016E630814060A1C040C_inline (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1460,7 +1460,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mic_get_CurrentDeviceInde
 		return L_0;
 	}
 }
-// Method Definition Index: 124493
+// Method Definition Index: 124495
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Mic_set_CurrentDeviceIndex_mBE12F013AA9E4960005FA3E555C91F59EFBAB01E_inline (Mic_t754EFE9D630FC1FBB701EB317849C522C0F384F4* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1470,7 +1470,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Mic_set_CurrentDeviceIndex_m
 		return;
 	}
 }
-// Method Definition Index: 111444
+// Method Definition Index: 111443
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* LoggerRegistry_get_Instance_m950D14AD43DAFD4E5773FB62516843F2B04EC5E7_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1486,7 +1486,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* LoggerRegistry_get
 		return L_0;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m9832942FE310479E64D9D0D23F29C65305BE1622_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1495,7 +1495,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m9832942
 		return L_0;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mCCC05B98943E8F4E0F6FBF47063A269048AE71E5_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

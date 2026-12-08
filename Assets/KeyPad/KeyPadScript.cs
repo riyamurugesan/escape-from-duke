@@ -1,134 +1,92 @@
-﻿using System;
-using System.Linq;
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UI;
 using TMPro;
 
 public class KeyPadScript : MonoBehaviour, IVRClickable
 {
-    public int[] Code;
-    public string CodeLength = "4";
-    private int Presses;
-    private string result;
-    
-    private string ScreenText;
-    public GameObject Screen;
-    public string Correct;
-    private int reset;
-    private TextMeshPro screenTMP;
+    [Header("Code Settings")]
+    public int codeLength = 4;
+    public string Correct = "1234";
+    public float wrongCodeResetDelay = 0.75f;
 
+    [Header("References")]
+    public GameObject Screen;
+    public GameObject targetToDestroy;
+
+    private readonly List<int> enteredDigits = new List<int>();
+    private TMP_Text screenTMP;
+    private bool isLockedOut;
+    private string statusOverride;
 
     void Start()
     {
-      
-        Code = new int[(Convert.ToInt32(CodeLength))];
-        Presses = 0;
-
         if (Screen != null)
         {
-            screenTMP = Screen.GetComponent<TextMeshPro>();
+            screenTMP = Screen.GetComponentInChildren<TMP_Text>();
         }
-    }
-
-    void Update()
-    {
-        if (screenTMP != null)
-        {
-            ScreenText = string.Join("", Code.Select(i => i.ToString()).ToArray());
-            screenTMP.text = ScreenText;
-        }
+        RefreshScreen();
     }
 
     public void OnVRClick(GameObject hitObject)
     {
-        if (hitObject.name == "Base") return;
+        if (isLockedOut || hitObject == null || hitObject.name == "Base") return;
 
-        Number numberComp = hitObject.GetComponent<Number>();
+        Number numberComp = hitObject.GetComponentInParent<Number>();
         if (numberComp == null) return;
 
-        int codeLen = Convert.ToInt32(CodeLength);
+        int targetLen = Mathf.Max(1, codeLength);
+        if (enteredDigits.Count >= targetLen) return;
 
-        if (Presses < codeLen)
+        enteredDigits.Add(numberComp.number);
+        statusOverride = null;
+        RefreshScreen();
+
+        if (enteredDigits.Count == targetLen)
         {
-            Debug.Log(hitObject.name);
-            Code[Presses] = numberComp.number;
-            Presses += 1;
-        }
+            string result = string.Join("", enteredDigits);
+            Debug.Log($"Entered code: {result}");
 
-        if (Presses == codeLen)
-        {
-            result = string.Join("", new List<int>(Code).ConvertAll(i => i.ToString()).ToArray());
-            Debug.Log(result);
-
-            if (Correct == result)
+            if (result == Correct)
             {
-                // Add your door-unlock logic here
                 Debug.Log("The Code Entered Is Correct");
+                statusOverride = "OPEN";
+                RefreshScreen();
+                isLockedOut = true;
+
+                if (targetToDestroy != null)
+                {
+                    Destroy(targetToDestroy);
+                }
             }
             else
             {
-                Presses = 0;
-                reset = codeLen - 1;
-                do
-                {
-                    Code[reset] = 0;
-                    reset -= 1;
-                } while (reset > -1);
+                StartCoroutine(ResetAfterDelay());
             }
         }
     }
+
+    private IEnumerator ResetAfterDelay()
+    {
+        isLockedOut = true;
+        yield return new WaitForSeconds(wrongCodeResetDelay);
+
+        enteredDigits.Clear();
+        statusOverride = "TRY AGAIN";
+        RefreshScreen();
+        isLockedOut = false;
+    }
+
+    private void RefreshScreen()
+    {
+        if (screenTMP == null) return;
+
+        if (!string.IsNullOrEmpty(statusOverride))
+        {
+            screenTMP.text = statusOverride;
+            return;
+        }
+
+        screenTMP.text = string.Join("", enteredDigits);
+    }
 }
-
-
-
-
-
-
-        // ScreenText = string.Join("", Code.Select(i => i.ToString()).ToArray());
-        // Screen.GetComponent<TMPro.TextMeshPro>().text = ScreenText;
-
-        // if (Input.GetMouseButtonDown(0))
-        // {
-
-        //     Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-        //     RaycastHit hit;
-        //     if (Physics.Raycast(ray, out hit, 10))
-        //     {
-                
-        //        if(Presses < Convert.ToInt32(CodeLength))
-        //         {
-        //             if (hit.transform.gameObject.name == "Base") { }
-        //             else
-        //             {
-        //                 Debug.Log(hit.transform.gameObject.name);
-        //                 Code[Presses] = hit.transform.gameObject.GetComponent<Number>().number;
-        //                 Presses += 1;
-        //             }
-        //         }
-        //        if (Presses == Convert.ToInt32(CodeLength))
-        //         {
-        //            result = String.Join("", new List<int>(Code).ConvertAll(i => i.ToString()).ToArray());
-        //             Debug.Log(result);
-        //             if(Correct == result)
-        //             {
-        //                 // This is where you can add you're own code that will run when the correct code has been entered
-        //                 Debug.Log("The Code Entered Is Correct");
-        //             }
-        //             else
-        //             {
-        //                 Presses = 0;
-        //                 reset = Convert.ToInt32(CodeLength)-1;
-        //                 do
-        //                 {
-        //                     Code[reset] = 0;
-        //                     reset -= 1;
-        //                 } while (reset > -1);
-
-        //             }
-        //         }
-        //     }
-
-        // }
-

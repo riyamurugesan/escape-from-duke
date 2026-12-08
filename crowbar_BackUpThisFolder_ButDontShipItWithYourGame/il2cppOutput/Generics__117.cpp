@@ -2746,7 +2746,7 @@ inline void ArraySortHelper_1_Sort_mF3DCF41E357DAA8F076525E88087C37C142D13AE (OV
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mAEA05C582E78FBB0475647607341759190870C4D_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2759,7 +2759,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mAEA05C582E78FBB04756476073
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m1857A58262743A4049560B65025A769148322DD9_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2800,7 +2800,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m55B76D98DB9C21A37EC187D87E317D1BB4574AEF_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2875,7 +2875,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_mC00F65EE58AD53F26F614A68E3554A0C3A0E0EA4_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2886,7 +2886,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_mC00F65EE58AD53F2
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_m7162475ACD8141461D6039F947836670C61DD76E_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2959,7 +2959,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m29AB61F0F7B4DB5FB69727C41550D85A9060E3B0_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2968,7 +2968,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m29AB61F0F7B4DB5FB69
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m576B50A38E555D0364969CFC8DCD322C9FAEF0AB_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2976,7 +2976,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_m2A9A7757B6DE295074EC689861E11EB808C857D1_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2984,7 +2984,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_mFA99D4ADDDD929911F3323AEBA50973599CA5881_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2992,7 +2992,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_m7AEB1F6BCE78C855238753B54F7F1BCD0CF67795_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3000,7 +3000,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_m555A1D9F50E475B4CCFC48AAA0B017A11E513177_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3031,7 +3031,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 List_1_get_Item_m8D0525F683CD5F3D497D1BBA01AE0B61016850D3_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3057,7 +3057,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_mD841F3FA6160290E045824487A7CF615AF662F1E_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3085,7 +3085,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_mDE5CAA54E98BC0730284035AB67638324C9833F0_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3121,7 +3121,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m5CAF3F2BB976243FFB64A17F0C2172CF4755B4C2_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3134,7 +3134,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_m1502AF17D331E51DF542A04D719B2EAF6DBEEA31_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3178,7 +3178,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_m45DE9EFB028C9C39ADA4D57A68069522838D1A36_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3218,7 +3218,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m4A0CFBA2081A6710DFAB8BF3B5CBA83AE67924CA_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3238,7 +3238,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m4
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_mA2AF0835322EB746A6F48048E8C3331C75A9D878_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3283,7 +3283,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m71215DAE33B75AFE499306153B3A64193B776F75_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3294,7 +3294,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m71215DAE33B75AFE4993061
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_tD08532EC56894A759C7DA69F48B8187961B28434* List_1_AsReadOnly_m2D3740C0C537EC2E12A003951A5290910FD6086F_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3304,7 +3304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_tD08532EC56894A759C7DA69
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m8AD2D1EB12386A85C7DBE37D9F569A25423B6F4F_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3357,7 +3357,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m33B0DD8EB9D83F4FA0124B634E15CFA63C63B85E_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3370,7 +3370,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m33B0DD8EB9D83F4F
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m2E51012FDC71F0D058C8BEF56ED009540FC83608_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3384,7 +3384,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m2E51012FDC71F0D0
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_mD0FCEAD6262495021405E5AD4FF2E6EEF0591509_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3405,7 +3405,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m0A38158525D87451227DD9C214A1DE3A896D3F31_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3428,7 +3428,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_m75B5B224A8A1CEEAE165771FAFE7F27C53C7A661_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3454,7 +3454,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mDECF79BD14352A77F107682ED031DE0F1D8FCA9B_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1U5BU5D_tC00576CAD02E9D6E3D1E408DFBA5A565FEDBF0DE* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3464,7 +3464,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mDECF79BD14352A77F107682ED
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_m786309C2459AD9119A4352A59F0712AB40A0342A_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3525,7 +3525,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m4A7D557C7D08AA5BDB84F2A16301CF0AF523E0E3_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1U5BU5D_tC00576CAD02E9D6E3D1E408DFBA5A565FEDBF0DE* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3538,7 +3538,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m4A7D557C7D08AA5BDB84F2A16
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_mE65EE063CEF473F9873E9AAD1B2D89689F384EF7_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3613,7 +3613,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mD45B9DF81D6E743EEBFC7F81C91D6E347A168DD5_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, Predicate_1_t5C8D5FAE90584AFB3FA006303293EA23BB7DF237* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3624,7 +3624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mD45B9DF81D6E743EEBFC7F81C
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 List_1_Find_m46C485A0F745A62470703A2969A079F2B0146720_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, Predicate_1_t5C8D5FAE90584AFB3FA006303293EA23BB7DF237* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3694,7 +3694,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* List_1_FindAll_mBB2158F6B1B9664AF786401368F3D4EB2D511B88_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, Predicate_1_t5C8D5FAE90584AFB3FA006303293EA23BB7DF237* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3767,7 +3767,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m93037FE0F57408D5247368E4DF33C0982B9FE37D_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, Predicate_1_t5C8D5FAE90584AFB3FA006303293EA23BB7DF237* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3779,7 +3779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m93037FE0F57408D5247
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mBF9B27D06F1E637992235676A2F85E40A98D946C_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_startIndex, Predicate_1_t5C8D5FAE90584AFB3FA006303293EA23BB7DF237* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3793,7 +3793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mBF9B27D06F1E6379922
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mF5E8CFFB6BEEED008D0054F29586F3A0B6CEA359_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_t5C8D5FAE90584AFB3FA006303293EA23BB7DF237* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3896,7 +3896,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_m3E3B43E4F2974DA8A03A23FC60CE9F93B357B139_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, Action_1_tCD9FA8EC2686A75A15BDCFEF9C5EE6F11F580F66* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3971,7 +3971,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t39FCEE7F655D6118CB963BB2F859D7AA64964BAA List_1_GetEnumerator_mB1A0D78F2DB8D27D09A02F5E4E8EE24F4424E9A4_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3982,7 +3982,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t39FCEE7F655D6118CB963BB2F859D7AA6
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m9F27F906643BCF3D3148B028E8C9072B9761D7AF_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3995,7 +3995,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_m6B1DE0D078F005626BF2F1B464EEE1FABB9F2D6C_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4008,7 +4008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* List_1_GetRange_m17A151EAD84D0635BC2F4785024F2ED31150FA11_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4071,7 +4071,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m9035926F0E9FB3C73BAD10EB6D17C55E03E89A8D_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4084,7 +4084,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m9035926F0E9FB3C73BAD1
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_mE92DFBC63F3342454DF77626D73660DD0ABC65DF_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4110,7 +4110,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_mBDE5111DA23F3144A38CBAFE22ECE123B09D0EE2_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4175,7 +4175,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_m37EFA20289936151D9BB39BEC3AB6C11C564FB65_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4219,7 +4219,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_m3845D6C62C6B57B38D8C9BA1A06C8533C66BAA0B_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4440,7 +4440,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m43F012755AE04752EA4ADC8E55C3E076BC589A2B_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4467,7 +4467,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_m4D94C94F520980DFE668299CAEF894FF91F4AF21_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4492,7 +4492,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_mC6BDEB521AFD0D98FB53A92610AEEC890EFED174_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, Predicate_1_t5C8D5FAE90584AFB3FA006303293EA23BB7DF237* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4646,7 +4646,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_m2AE3FEBBD50AD8D786BFC61AAC9CD673ED6D3F13_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4697,7 +4697,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_m0EC9D81448920681707291FC81DBC45058F8B75F_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4781,7 +4781,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mEC188CD65C9A7769529AD948D3F852940386E517_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4792,7 +4792,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mEC188CD65C9A7769529AD948
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mA489BE241681DD4E33D6725D18F5EAF90E767766_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4855,7 +4855,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m831A4DBA8FEE28BB87A737E571CE3F39847B6877_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4866,7 +4866,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m831A4DBA8FEE28BB87A737E571C
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m48DE028AA8A90898C1F55EEA4D65098E54FC03E0_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4878,7 +4878,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m48DE028AA8A90898C1F55EEA4D6
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mD71971F7148E1D11E052AD0EE316765495CB18B9_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4942,7 +4942,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mDADB375CAD33C2CF55CFE88D9411347C79A965F6_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, Comparison_1_tDAB30CAC9A18F597BCBD8F2E5A5BFB840931DBB7* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4980,7 +4980,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_tC00576CAD02E9D6E3D1E408DFBA5A565FEDBF0DE* List_1_ToArray_m376FEEDF8B1B8273915D41EA8B9A9BA36D1D6B5A_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5011,7 +5011,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_m0750E236AA2B0B0783DDEAE9EDED0DCE287716E4_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5040,7 +5040,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_m2862B014E2A7DEAF643F04B2848129BC7D3CD9D2_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, Predicate_1_t5C8D5FAE90584AFB3FA006303293EA23BB7DF237* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5101,7 +5101,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_mC94AF7E2C53ACCC8F59BEAB69C4A1A1FD594B0CD_gshared (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5220,7 +5220,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m511AC6F4525DB254D0BAE4BDE8FD1DB659CB5ABA_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5239,7 +5239,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m511AC6F4525DB254D0BAE4BDE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mEDBEA42354ABDBEB1DBD95ABF4F8FA21C10050B2_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5252,7 +5252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mEDBEA42354ABDBEB1DBD95ABF4
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mD90A49BE6B4525A3411FC526A4D9B467F4E6943F_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5293,7 +5293,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m4CD6EF8A9CF36F2F0953F8862630C93BA540A3F6_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5368,7 +5368,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m715E335C8F799881E40B3923595FC40AEB2ABFEE_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5379,7 +5379,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m715E335C8F799881
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_m33F8E607ED3ED8AFA017CA982ED540C0887E4A73_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5452,7 +5452,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m52CDFFA3784A4083DDF352F60AD0874CADED3DAA_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5461,7 +5461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m52CDFFA3784A4083DDF
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m6035552A8D50DE338B3AB0DEAD2304F51B55880C_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5469,7 +5469,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_mF8EEE0C113CDE3E066D383A167AADFD288D20F88_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5477,7 +5477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_mE8B7CE1B5AB82BDFB1B0D24535BEAAE3E46982A9_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5485,7 +5485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_m79377FEA8239A5C5132E39B5211BCC2C68BFA0FA_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5493,7 +5493,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_m00692CE1306E6449B01A01A44D5B44C3E2538267_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5524,7 +5524,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 List_1_get_Item_mAF1632000DAE39507E0F7A7E664FC2C86E30C792_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5550,7 +5550,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_mD051F4B610E9EC19C4D51D2AA9BE7D84C4DED736_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5578,7 +5578,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_m9E950A53965D4E2350A26022F2AD0523F2A54C80_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5614,7 +5614,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m0FF489F4C61FAD1760B3A9E4CD84690774A5733E_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5627,7 +5627,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_m394A90F2B39E0700B307E8106ED3728FC07F5663_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5671,7 +5671,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_mAE072B9B0FBE8E6106F98E2464018E5E99716688_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5711,7 +5711,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m275CBA9C9D272F8CE00122CDC68CFCCAB6E732C6_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5731,7 +5731,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m2
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_m393A7F9CF43C1AE5B1AE51151E83B64888F643CE_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5776,7 +5776,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m9380EC91304332F4802308524DEA1D9CC4565F55_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5787,7 +5787,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m9380EC91304332F48023085
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t347DB17BA9AA559462E87A52C4C083A456643C37* List_1_AsReadOnly_m32A220C755BC61D527E1D890F55F05B09195D31E_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5797,7 +5797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t347DB17BA9AA559462E87A5
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m05EE089514BFE2D846F889AEA439103EB39EF28C_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5850,7 +5850,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mAE99A6DC32216FA6D2F63442D56CB5DCBA446369_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5863,7 +5863,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mAE99A6DC32216FA6
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mA67FA413F09902AE40E7E5D7EAF349C9D5973D6F_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5877,7 +5877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mA67FA413F09902AE
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_m27410ED6F1D2191AB2DC881AADE0F7E49D85FC53_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5898,7 +5898,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m60983BE7BC146B58706875A051B2A63094FFD0AD_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5921,7 +5921,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_mEA5D277FCDDBF99C40A0C369064D55DE520F55F7_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5947,7 +5947,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m61CE909FE7D1301C1B4A1F1292E29643AA3E237B_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1U5BU5D_t7EABD62E94405467114920104CAF75C7ABEB1D6D* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5957,7 +5957,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m61CE909FE7D1301C1B4A1F129
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_mAE95E89EA7B5F42119BC940CE5F31FFD0AFF2E65_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6018,7 +6018,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m67D0914F29FE8FCDEA0D3C76DC4ADC2ADE3E802F_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1U5BU5D_t7EABD62E94405467114920104CAF75C7ABEB1D6D* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6031,7 +6031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m67D0914F29FE8FCDEA0D3C76D
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_m18720BA301B324C70A415FA0AE0F9DC8BF1EE2E6_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6106,7 +6106,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_m9E719FECC388FC80A1059F595061412FE1629F88_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, Predicate_1_t985255B49D3985CBBFA80D4EA4E407E61602A9B8* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6117,7 +6117,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_m9E719FECC388FC80A1059F595
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 List_1_Find_m4A8C726AE14D1D82A4BB771DD12E375201403152_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, Predicate_1_t985255B49D3985CBBFA80D4EA4E407E61602A9B8* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6187,7 +6187,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* List_1_FindAll_mCFDCB299994D7B76A28D2DBBB81750201F90ED8D_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, Predicate_1_t985255B49D3985CBBFA80D4EA4E407E61602A9B8* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6260,7 +6260,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m35F03D328A9AD4D4F2BBADC8386E6AFCD9175DF5_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, Predicate_1_t985255B49D3985CBBFA80D4EA4E407E61602A9B8* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6272,7 +6272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m35F03D328A9AD4D4F2B
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mECF0F871841240666E090B6DF8FFE1AC66C7D7F3_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_startIndex, Predicate_1_t985255B49D3985CBBFA80D4EA4E407E61602A9B8* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6286,7 +6286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mECF0F871841240666E0
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mD065E22E767C9E066EFE89E03A217D183C909D8B_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_t985255B49D3985CBBFA80D4EA4E407E61602A9B8* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6389,7 +6389,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_mC3C51DEBA4C7D74E051E62B25FC05C9EE1F8C68F_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, Action_1_t3159B0B3218C189E0DE75F1AAD795234E0540C13* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6464,7 +6464,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC0D63CC159407264E239F9E1A405493F3C85D35E List_1_GetEnumerator_m23822766EA680CD13806D26204E5AB1550004470_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6475,7 +6475,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC0D63CC159407264E239F9E1A405493F3
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m082429B861E5D03BE915867F40104C3B0E340584_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6488,7 +6488,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_mCC00F84D32E290E054E036A13DE0F289AB644D6A_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6501,7 +6501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* List_1_GetRange_mA72E0CB82057D179DEB612D6D0B2F4A8ADAFF3BF_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6564,7 +6564,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m4732AEB2B9499CAC0C415E10A51A0E9BC46FDBCE_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6577,7 +6577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m4732AEB2B9499CAC0C415
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_m25E2D45E8BD838D8DFC1881E529D0B8C116DC326_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6603,7 +6603,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_m872C41EECC60D8D027BDC114F1CF736FFE5CD6E6_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6668,7 +6668,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_m593706F33A48F296CAFAE348AF3D4223393E4C68_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6712,7 +6712,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_mD9B88706DC90FF684FB477744BFFB7966CB08627_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6933,7 +6933,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m52229111F169953AA2643154F9E70412920F7E62_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6960,7 +6960,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_m76B6D24CB4174277B7962E92EA324DEAFA359890_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6985,7 +6985,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_mC022ECFD394D70D9D4D874E0FBE114490CE7895E_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, Predicate_1_t985255B49D3985CBBFA80D4EA4E407E61602A9B8* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7139,7 +7139,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_mCF0731F65546962E6D4117D681110FFB4E08FB44_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7190,7 +7190,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_m57C490307AF0330D00445CC1572EC5360B86D401_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7274,7 +7274,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mF02A85FDCA2A1A3073926F4EB11FC1B4EC550FA8_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7285,7 +7285,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mF02A85FDCA2A1A3073926F4E
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mEB46F1709A3DF04565F325F684779482860416B1_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7348,7 +7348,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m77926CCB3ABE12A4C57972F9A4CEF5F7C77E34F6_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7359,7 +7359,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m77926CCB3ABE12A4C57972F9A4C
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mBF756E2D0942BEBDC7F5413096E2964373972504_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7371,7 +7371,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mBF756E2D0942BEBDC7F5413096E
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m9B66DDBE4C88A60B2B412F31F54CE0AAD56A146E_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7435,7 +7435,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mACE79277BE00D297FE62E61F08AAACEC0F7815A3_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, Comparison_1_tC35CF262356CC250250033A7315D1D2EA2938334* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7473,7 +7473,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_t7EABD62E94405467114920104CAF75C7ABEB1D6D* List_1_ToArray_mFE8A0F09995A4166698B801465D332996418E5DF_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7504,7 +7504,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_m5F10EE0219C05123D93569809A973A7F4DD86F05_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7533,7 +7533,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_mA8C85E55BDF04FD6B0593E465F2B16122E6C8655_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, Predicate_1_t985255B49D3985CBBFA80D4EA4E407E61602A9B8* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7594,7 +7594,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_mF670575DDED53D045100C427FD0EC82837CA17D7_gshared (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7713,7 +7713,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m58F03B41EADA93EF5D5BD132C5C9EC8C3C4EE3D1_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7732,7 +7732,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m58F03B41EADA93EF5D5BD132C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7D2556427681980A171BE05BC334ED2CD214F21F_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7745,7 +7745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7D2556427681980A171BE05BC3
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m65C3ADAC7101282C571498C056158C0CFC78BE3E_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7786,7 +7786,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m38C978BC527D3CF7B8E0AE15FE9CE4FA1B9E1CDC_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7861,7 +7861,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m732B9FCEE9F878D3E1496B821393B1B4EC61D3EF_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7872,7 +7872,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m732B9FCEE9F878D3
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_mBCE0661E5DBC93DF0B2C4FA13F39EF03E04BA3E3_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7945,7 +7945,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m5D5BC0CED5B048DCDFED34643D4DA1DDF526D041_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7954,7 +7954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m5D5BC0CED5B048DCDFE
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m8568A12A38B087CE0E0877562AA57D833D404BE1_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7962,7 +7962,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_m7C23A6CB22E4A6F1F401B6F3E8B768239A7B0638_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7970,7 +7970,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_m2DCB214DA631BD2F4E1C8F6B7B113C22FE4043A4_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7978,7 +7978,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_m880B4092E590608197837EE667D86D933D6088D8_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7986,7 +7986,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_m8DCB0F4C2E369B282856087EB65105DD747ABA54_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8017,7 +8017,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF List_1_get_Item_m94249CB3FC4CCAF6EE91971C9570F6C5D670477F_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8043,7 +8043,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m1C0BDF7B645C26ED2E80E268C3DF490061F0EE4D_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8071,7 +8071,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_m7356D3EDB342B20E103BB26BB13D9CD6BCCD8DA9_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8107,7 +8107,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m381BB97FA2BAD672387CF52E8C6519C0EF4D63BD_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8120,7 +8120,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_m275FE933387A91BBE9D83D190CC07837761C032F_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8164,7 +8164,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_mC0071AB96686AA6FD24F1E14B6EDD93E269895C7_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8204,7 +8204,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m6D27B2D4C9982FF77F0B2A9F9C8F17D0D0AB9854_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8224,7 +8224,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m6
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_m10882306959588E5BFFCB6AC6E01EB483E235976_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8269,7 +8269,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m2184519AE59FBD9ADFBBB642A0D35B785F9D3D48_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8280,7 +8280,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m2184519AE59FBD9ADFBBB64
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t8D50293FB4FBF3A7BB9AEBBCC3FDFD87FDDD70A0* List_1_AsReadOnly_mA579AE671ABD53B125F6A728EF9B94DF666C3619_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8290,7 +8290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t8D50293FB4FBF3A7BB9AEBB
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m2A7D141AA2A8B89CA629EB6B1C401CDEB1C59F5F_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8343,7 +8343,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m92338BF210EBD2296039321DD14249740632093D_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8356,7 +8356,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m92338BF210EBD229
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m63B5257F8E5962D5064A12B22BAD41B81E9F3F13_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8370,7 +8370,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m63B5257F8E5962D5
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_m358C478E7FB15971ECC0BB162D922418309BC9F8_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8391,7 +8391,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m81E297EF9B4E8DCC51DED87A4D1C2976E41565CF_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8414,7 +8414,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_m9B3542DF71D0EEDBDC2C07DA83C45300FDEFAC27_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8440,7 +8440,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mA48900658FC72BE7048EDA0EF4120EFC622F5069_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1U5BU5D_t59C3439C36FFF07C3F566D67704C714E12479D4D* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8450,7 +8450,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mA48900658FC72BE7048EDA0EF
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_m37CBB0D7C82D30036D7669EED85893B3069BFCF7_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8511,7 +8511,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m22DF6106E5F3D43E3D37018F632B5701DA2E7326_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1U5BU5D_t59C3439C36FFF07C3F566D67704C714E12479D4D* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8524,7 +8524,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m22DF6106E5F3D43E3D37018F6
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_m26F9139A1358AD24DBB61D828D5ECAD272172004_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8599,7 +8599,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mC6A2CE28BA0F864F0E51028C3D308AB170D98908_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, Predicate_1_tF73C8E06B97A21AC7BFB773E8FB556FD2A1DEE9C* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8610,7 +8610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mC6A2CE28BA0F864F0E51028C3
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF List_1_Find_m1CBF87CD084730E54B48AA0240999A4696B56AF6_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, Predicate_1_tF73C8E06B97A21AC7BFB773E8FB556FD2A1DEE9C* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8680,7 +8680,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* List_1_FindAll_m60AB0F24AA4F00CB9C5C49E4C684ECAAEFFDADAB_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, Predicate_1_tF73C8E06B97A21AC7BFB773E8FB556FD2A1DEE9C* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8753,7 +8753,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mDDB8C223D4A2645E0B99313C010973919854BEE0_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, Predicate_1_tF73C8E06B97A21AC7BFB773E8FB556FD2A1DEE9C* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8765,7 +8765,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mDDB8C223D4A2645E0B9
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m4C9EC8BA8B58FD7046A05ADF72B2B400707A7399_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_startIndex, Predicate_1_tF73C8E06B97A21AC7BFB773E8FB556FD2A1DEE9C* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8779,7 +8779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m4C9EC8BA8B58FD7046A
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m5B6B813C643E4C20E9944338EB74EC892A6A4FE9_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_tF73C8E06B97A21AC7BFB773E8FB556FD2A1DEE9C* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8882,7 +8882,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_m78A2F08F94579B4573817DD7191534F54B9C04BA_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, Action_1_tB7FFD0CFC96E13D90090B5650868AB577C0691D3* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8957,7 +8957,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t829D621676D6E30F7675079D22B3AB5BF2555BD5 List_1_GetEnumerator_mFEA2ED449C0802D0C99155108206B066F7C22C10_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8968,7 +8968,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t829D621676D6E30F7675079D22B3AB5BF
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mAEDAA35812D19D6560AED2F142BA6CF1127BF73F_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8981,7 +8981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_m061698BF0EE83B5748630CBF6F08146FB90F0E5E_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8994,7 +8994,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* List_1_GetRange_m080FF7DDABAF2497B529BEB3FFE7DA62E3DFA876_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9057,7 +9057,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m7BE6ED7159D92C68203229242B65754CE7E45C6C_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9070,7 +9070,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m7BE6ED7159D92C6820322
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_m927D9D7C565E7483C374FF097C1AB4051B3092D3_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9096,7 +9096,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_m573E8C564811F5C320F5F8C294CB96D4A5942F7C_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9161,7 +9161,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_m72930791DF21AACC3D4F553BA3FBD0D60C9721AA_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9205,7 +9205,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_m2E979078036EA8118411626C2B580EBA161BAFBD_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9426,7 +9426,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_mAF4240A3674C08DE4620FEC501C09C814AF101DD_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9453,7 +9453,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_m5079D45938D03426E7404BD6EAE9FA2E0E6AB11D_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9478,7 +9478,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_mB59A73F28A5AE7C92F1C638B6186421124FAEDE4_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, Predicate_1_tF73C8E06B97A21AC7BFB773E8FB556FD2A1DEE9C* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9632,7 +9632,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_m9610082D0B36B07D23FDF45D641F55EC5D02915D_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9683,7 +9683,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_mE3D2314DE1C4B7542D1FDAA8315DB503977517E8_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9767,7 +9767,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m4ADBDA870D79CBD8B7D3145265DB8F1DBBD5C9D3_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9778,7 +9778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m4ADBDA870D79CBD8B7D31452
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mD9CBE031281003272227F982102C7DDD2B66EC99_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9841,7 +9841,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mC39127C4C6EF0FABCA0709DFE1EF2137F0376E29_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9852,7 +9852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mC39127C4C6EF0FABCA0709DFE1E
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m95E48DFEB1E019EED18C009CA94D645212C28DB7_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9864,7 +9864,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m95E48DFEB1E019EED18C009CA94
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m94D88A82A64905CDB6394FFE9800C5303932457B_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9928,7 +9928,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m3D367E96F3D8BBCB2DA3ABE3253BC883B90D746B_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, Comparison_1_t7ADB0B0DCA862EC91FB91E60ECBCBF0B0D03832E* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9966,7 +9966,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_t59C3439C36FFF07C3F566D67704C714E12479D4D* List_1_ToArray_m69735EA37A61777A06BB26E0912867422813E681_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9997,7 +9997,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_m28A493C78CDE992C7449AED2C4D2ADA1606F5248_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10026,7 +10026,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_mCDAACBA3EBF552BE433E665B0C3D6F12DBABB326_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, Predicate_1_tF73C8E06B97A21AC7BFB773E8FB556FD2A1DEE9C* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10087,7 +10087,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_m6A1696621B12045FAFFC41D414813A33BCBB5FC3_gshared (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10206,7 +10206,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m4DE100CCC93622B0744581D9555331CDD002F4A3_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10225,7 +10225,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m4DE100CCC93622B0744581D95
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m9A6DF129AD03C4DC5A075B840C0D4366F98D073F_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10238,7 +10238,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m9A6DF129AD03C4DC5A075B840C
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mDEF2A4B4A34F0FED844CDFB2F5F11A3FB3D02F80_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10279,7 +10279,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m2306071B2F773B9C5D36CCD3F1B3C1434C65CACD_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10354,7 +10354,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m4D214DBE325FC562487648995B1E65FA162772F3_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10365,7 +10365,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m4D214DBE325FC562
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_m272CB6D0B324C787A941C07F2D229AED7AAF98CB_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10438,7 +10438,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mA152EB2D0024B822DD72A50C879986415A8BF3B0_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10447,7 +10447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mA152EB2D0024B822DD7
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m5A723C295859FE045111986AED6008C558E55597_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10455,7 +10455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_m1F3F7F65A55F308040BD3F5E56217F2B5E0D547F_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10463,7 +10463,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_mFC916F412CE76D4FC97E0CCA0C5B919B9BAFEED6_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10471,7 +10471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_mACBA563891EDD6FF747A2EB1C0F4FC51380A2DF4_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10479,7 +10479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_m8206B5D6CEE1A7D0ADD8B24CEE139C1ECFE4268F_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10510,7 +10510,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B List_1_get_Item_mBD91BBEC7EBC716EEC406143D3B500ABB4DC687D_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10536,7 +10536,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m6BAF7B411B1344FAE0B103D80908ABEC20729D8D_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10564,7 +10564,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_m931722FE5105FD8D3FBCF787C260281A85C54B1B_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10600,7 +10600,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m3B0D6A9A6BD6D2023E2445F51C3B37E5AC0469C0_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10613,7 +10613,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_m4ABA0D41CD6A6F4C70612D23EEBF19E76B300F72_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10657,7 +10657,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_m3F9CDB6725DF1F6C52ADA86E72E30019CD1B5732_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10697,7 +10697,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m16F08D3BDF313118C7287DCCA610003D813266D4_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10717,7 +10717,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m1
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_mD8ADC2230B05149AC45BF78223F4903B684A3D28_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10762,7 +10762,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m58638D40F95FA771B54E312AF4B2B1FABE52A8BB_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10773,7 +10773,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m58638D40F95FA771B54E312
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t0E7D07C62193C9AD7D902F95D2A4870C360C00F5* List_1_AsReadOnly_m300BC9C20FC8BA23E84C16921FBCD4B9B5C65D92_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10783,7 +10783,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t0E7D07C62193C9AD7D902F9
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m73730E9F15B416419F31968C744D07425BEE552E_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10836,7 +10836,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mB87004AB41D3891E1973CFA13632C5B145E56CF1_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10849,7 +10849,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mB87004AB41D3891E
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m2547785BD4AD8B654043D30005203F973A9B458D_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10863,7 +10863,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m2547785BD4AD8B65
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_mBF9CF6F66C6FB443D327A683364B00B49D86C561_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10884,7 +10884,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_mE97A30E75F79C7BDF2D3AA1A2FDB64A8E4B21F60_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10907,7 +10907,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_m65F43AA3BDE871839B4F6D778414254630B1E09D_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10933,7 +10933,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m1F69ED879C8333D51F8DB5A62CEF55D2641FFF85_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1U5BU5D_t836948FDAA1C98F2D1469DC34F6ED064D2E116C8* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10943,7 +10943,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m1F69ED879C8333D51F8DB5A62
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_m35A12E714F862EC165B809E29DD6BDCBE776DC2C_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11004,7 +11004,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m364E5EA63DE6FE728CC682492EC7F99A7F30BB45_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1U5BU5D_t836948FDAA1C98F2D1469DC34F6ED064D2E116C8* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11017,7 +11017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m364E5EA63DE6FE728CC682492
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_m237A440037AF807F8A2112792A4864F99E6EF54F_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11092,7 +11092,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_m8DA09EF2CA7130F8035F405D8BC92DC3AF525C83_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, Predicate_1_t6308ABDCFABADE41706BB7452D2C8C9344882257* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11103,7 +11103,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_m8DA09EF2CA7130F8035F405D8
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B List_1_Find_mE251EE56B29950076E9E36C69BBE93FEFFA1BB37_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, Predicate_1_t6308ABDCFABADE41706BB7452D2C8C9344882257* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11173,7 +11173,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* List_1_FindAll_mD0F2B703EDD1C4B1DF339CF692140F19AD30CBC2_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, Predicate_1_t6308ABDCFABADE41706BB7452D2C8C9344882257* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11246,7 +11246,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mC3B3538E8CCE6671B67DE22CEE2D7332D3F4D823_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, Predicate_1_t6308ABDCFABADE41706BB7452D2C8C9344882257* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11258,7 +11258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mC3B3538E8CCE6671B67
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m4BDC38F997D14C1B943A3CD762F969AA011F166C_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_startIndex, Predicate_1_t6308ABDCFABADE41706BB7452D2C8C9344882257* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11272,7 +11272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m4BDC38F997D14C1B943
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mA26F28F0480363980125E7C9430C6BB224B30A42_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_t6308ABDCFABADE41706BB7452D2C8C9344882257* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11375,7 +11375,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_m22176E335992EFEF8B2AB8BE554AF164E01C380A_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, Action_1_t630BA63133F4945218D2270B48A6D3422650E171* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11450,7 +11450,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA09E09FA68172C86D3893E80503244243BC0E079 List_1_GetEnumerator_m1C55E139C010A665A265F968A3BFE6EC9C9E81D1_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11461,7 +11461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA09E09FA68172C86D3893E80503244243
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mEA837743D06090A949FA77A08D19DDE5164AC70B_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11474,7 +11474,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_m9B63565E826A1F02A83343201C4681C5C306F1B2_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11487,7 +11487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* List_1_GetRange_m3594666A62D57C029CF2336A23D8F5ADE8D1F7C5_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11550,7 +11550,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m5A87D787A1FDD10461C92C563B59630BBCA9CA89_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11563,7 +11563,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m5A87D787A1FDD10461C92
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_m3228611A8D29FCFBAF9B8F97FF4F4D7AD1B14255_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11589,7 +11589,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_m43B5AD858D636D4EA99622E8B5608319C98BFB9B_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11654,7 +11654,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_mBB90CF237B1A913EF1FE9F12CCC20310655E19A7_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11698,7 +11698,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_m5D5102F4C0D4E5F7951AC2413525439CF858A982_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11919,7 +11919,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m7FD9499360BC9C5E8D167E245C2E5757CE8385D7_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11946,7 +11946,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_m7DD338CF65E05755A457CD2CB0CE1E6835094CF2_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11971,7 +11971,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_m45526E657ED42F9355BD26A3EB9094C360DE30B8_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, Predicate_1_t6308ABDCFABADE41706BB7452D2C8C9344882257* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12125,7 +12125,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_mEB3F8E862038F3EF59D4A7A3FE14ECF91670E4E9_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12176,7 +12176,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_m50215AE1D2B19F041631A2A8B0C9814CDC20909F_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12260,7 +12260,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m83591E7F155D573C1236CA0D9622E21E7C9548D5_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12271,7 +12271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m83591E7F155D573C1236CA0D
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m1212C2806F646670E25E394B26B0B8BCE5E8A031_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12334,7 +12334,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m6831B28805CF2E0230713434C06CAE674FDD1391_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12345,7 +12345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m6831B28805CF2E0230713434C06
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mF157E1946068D06957EDFE124F368FDD4E057C66_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12357,7 +12357,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mF157E1946068D06957EDFE124F3
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m187EDAC7DD68F60FDBC83C37DF707810E9E18DF3_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12421,7 +12421,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mAA1FF038F9A2D008EB00F0A995B4CAC73B337819_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, Comparison_1_t632EF5D4BFF5B5E2E2B3B91289DC0C313397CB88* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12459,7 +12459,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_t836948FDAA1C98F2D1469DC34F6ED064D2E116C8* List_1_ToArray_mAC2FA99AD691E71738C1FDFD09379681D89E77EA_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12490,7 +12490,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_m8ED5629AAEEF5424DF8D26695189718984130FD2_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12519,7 +12519,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_m93631E9980899FDD2786CC09637063C75441D0A5_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, Predicate_1_t6308ABDCFABADE41706BB7452D2C8C9344882257* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12580,7 +12580,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_m12EC5923F983DDA5CE04433DFFDA3E63862D01CA_gshared (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12699,7 +12699,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m8D8E66F372464228CD323EB68C02F995FF234125_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12718,7 +12718,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m8D8E66F372464228CD323EB68
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m26C1161925416E7238AE32249FADC37340F898CC_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12731,7 +12731,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m26C1161925416E7238AE32249F
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m57D358E9563EFF7ACE015A10E6157B4C19A27CB5_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12772,7 +12772,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m59FB6599090D0F7EE19031EC6573F9E5EE2BF367_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12847,7 +12847,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m2B5D11A578849F736BF98253B36CF8494971AC90_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12858,7 +12858,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m2B5D11A578849F73
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_m3A85E76E63C920B594CECEADC8180486A181289E_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12931,7 +12931,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mED43920F4F9F51D2BA5D82C71131DE1BF6392879_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12940,7 +12940,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mED43920F4F9F51D2BA5
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m9E80FC01652BA776A3D70BD4C927B6C56624AF5B_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12948,7 +12948,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_m56F812666B5351239455E3C019525BE1F95511BB_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12956,7 +12956,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_mEEB6917E0D81AEFF2CA3A0E709A5C5CF39A43E2F_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12964,7 +12964,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_mE39E68E9BDD0DE89A3D5E297740F2088100CCEE8_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12972,7 +12972,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_mAA043A9050530385389BE0E12DB81FD1D40A0DB1_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13003,7 +13003,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 List_1_get_Item_m29FFD3398020D37802936C70D8DD3CFEB9A3D47D_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13029,7 +13029,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_mE554DB2CF368C04EBE877C093A7E2528D693B0BA_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13057,7 +13057,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_m373460DA252F9E7C8EB0E4F91278F11351A04C5F_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13093,7 +13093,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m797DE032892E0D147E6222C4CBD5E31FD3437338_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13106,7 +13106,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_m114E45832D10BDF7BD17A41601F5ED371FDA2484_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13150,7 +13150,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_m994C62D67CF86B418F307DF7DBC591E8AD058837_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13190,7 +13190,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m64435AA0F0B42D24C9B943E4CEB3ABF6533919D3_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13210,7 +13210,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m6
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_m8B8906B4B30D9C1BBF58E728F170042166C023AE_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13255,7 +13255,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m7AC5C18E6A40BC702A52C20C8F8912BB77CD9F75_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13266,7 +13266,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m7AC5C18E6A40BC702A52C20
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t210BFA48AADB2A2C96D9FB2032D58415A94B6EE3* List_1_AsReadOnly_m6EEFCC80974BBC491F62087C8372D0F4C399E7EA_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13276,7 +13276,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t210BFA48AADB2A2C96D9FB2
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m3A03184EE44D6B8CE99C0912224FB6AF29D31A5F_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13329,7 +13329,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mE12567FBD914737BDC38284531AF7B0802894D1B_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13342,7 +13342,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mE12567FBD914737B
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m34A9D5498A522DD7246B42A5FB6CF81529F9239C_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13356,7 +13356,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m34A9D5498A522DD7
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_m4A1DB9736364DD4E375FA881B7C626940F11B66E_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13377,7 +13377,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_mE21DE11A67C33448C99798E7555F04E83DA4C2F3_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13400,7 +13400,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_m1F4762C5958CED66127765B15865CF31C56B3F78_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13426,7 +13426,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m9226782E2D1C661DB2AED1F2B5E65592B81DD715_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1U5BU5D_tBA56B5E07336ECB1C395415DFCA367ADF5D2B831* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13436,7 +13436,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m9226782E2D1C661DB2AED1F2B
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_mC4158404EC00BA04DEC85A9285BB936AED4015A7_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13497,7 +13497,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m5653AF4C19CF53F072C814ED07D917670D03ED5A_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1U5BU5D_tBA56B5E07336ECB1C395415DFCA367ADF5D2B831* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13510,7 +13510,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m5653AF4C19CF53F072C814ED0
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_m76BD9C7041FF22042927000AEF752D67AD5D8CEA_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13585,7 +13585,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mD10ABCB7C9D5C3E302B93A8028B6B3529AACAACB_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, Predicate_1_t29F5D311D0900B5673890F3FBC5F76B7ACA0A62F* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13596,7 +13596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mD10ABCB7C9D5C3E302B93A802
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 List_1_Find_m218E43853DD2A3277D74B7D53DD3D51132DBD3CA_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, Predicate_1_t29F5D311D0900B5673890F3FBC5F76B7ACA0A62F* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13666,7 +13666,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* List_1_FindAll_m8A284442FDC855EAF9A0B3C39929E324AED0AFC3_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, Predicate_1_t29F5D311D0900B5673890F3FBC5F76B7ACA0A62F* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13739,7 +13739,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m3E7FCB66B825A8DE51417C60351C0DCFC01BA392_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, Predicate_1_t29F5D311D0900B5673890F3FBC5F76B7ACA0A62F* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13751,7 +13751,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m3E7FCB66B825A8DE514
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m95377CCF34E8DCE36CF3D53166B86420DC85CB84_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_startIndex, Predicate_1_t29F5D311D0900B5673890F3FBC5F76B7ACA0A62F* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13765,7 +13765,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m95377CCF34E8DCE36CF
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mC0044DEBE73F81EB41ED964144C53ACFBBE69438_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_t29F5D311D0900B5673890F3FBC5F76B7ACA0A62F* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13868,7 +13868,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_mE04D0B76A09CDAE50E87C8901AB9EABE67C4A2E6_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, Action_1_t2F8EB792E98A86280760B3F324D53114228CC9BE* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13943,7 +13943,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC2E5706463FAEB7D294B2714FEFAD59F67C4BE71 List_1_GetEnumerator_m3B2B59D94712E704A82D6663AA2E031E2A07E855_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13954,7 +13954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC2E5706463FAEB7D294B2714FEFAD59F6
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mDD87B8C6A6B6946084FD9806108AFBB4462EC0F2_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13967,7 +13967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_m44E8F36ABFE9007EE33EED85897B975521CD985A_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13980,7 +13980,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* List_1_GetRange_m86324FC303ADFFB24A8D2CAFB8E90B78BF45EC40_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14043,7 +14043,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m1CCF76AC51CA53A5875446E35DF6DA5255C3633C_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14056,7 +14056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m1CCF76AC51CA53A587544
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_m55572DC924DE8F955C41DBA3002C08E3C959BE2A_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14082,7 +14082,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_mDBAA428DE6484813F309082A013FE2B955C391C4_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14147,7 +14147,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_m1B05A05D3227E192DDAF0CBD99BD8594E538FC7A_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14191,7 +14191,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_m4E93EE8751AA54D4A0408214CD9A142A3437DC45_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14412,7 +14412,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m11DCF8928D1ABA8311F98E5DD88E967252A4AA66_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14439,7 +14439,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_m1939497383C6033EFC463F1D9AAAE19111B3985B_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14464,7 +14464,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_m4ABCE513F521B70E798035FB0CB0B02B56CE470E_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, Predicate_1_t29F5D311D0900B5673890F3FBC5F76B7ACA0A62F* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14618,7 +14618,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_m0C9681A6A62B0636E44BC391DB6FB04B20B0F2E7_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14669,7 +14669,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_m93D2759F9C2011E540F0AE6205A081438FD95B99_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14753,7 +14753,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mEACBD9CA975B664CA2EDA0FC4BB84FBC59CAC95C_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14764,7 +14764,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mEACBD9CA975B664CA2EDA0FC
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m59C49D9B8CDA07359999662BBD7AD6B0D66611B4_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14827,7 +14827,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m907BFDE38A7CE0C6C1CB75C30E1FB896ED0D9F50_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14838,7 +14838,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m907BFDE38A7CE0C6C1CB75C30E1
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m0B6A06A84A27D81DFE1DECF78725DCAFFBD9C526_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14850,7 +14850,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m0B6A06A84A27D81DFE1DECF7872
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m91542804DCFB8D59C142A24DF5BEE2A4DC5303BC_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14914,7 +14914,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m1132B5A0138F64BF1567884D9C575765F23BD466_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, Comparison_1_tBE3A82B90887ED2DFE372AB19B7F06E721EC674A* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14952,7 +14952,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_tBA56B5E07336ECB1C395415DFCA367ADF5D2B831* List_1_ToArray_mE1293A09F39CA4DB4C330063C69AB8A690377BEE_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14983,7 +14983,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_mF7E5EBFBED0D16D2E2F0FCF5BF3375CA60E8BF60_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15012,7 +15012,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_mE0455BCD6C6AC448AD8CA948B72932937692CD57_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, Predicate_1_t29F5D311D0900B5673890F3FBC5F76B7ACA0A62F* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15073,7 +15073,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_mB17EDFB24644BEE6EF6D5D9E9281E5A76457B33E_gshared (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15192,7 +15192,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mF630DF1E9ED1A579819237819D5B6D6807D79F3F_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15211,7 +15211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mF630DF1E9ED1A579819237819
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m2AD8B0AC265D9B8DEDBD355BE6CF0FD29C889648_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15224,7 +15224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m2AD8B0AC265D9B8DEDBD355BE6
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m9B0D75EE528B411818B0B96AA84A6D8187E2EBA6_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15265,7 +15265,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m831D842DF6F016428003D9D94F8BE95589961511_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15340,7 +15340,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_mA6D1B574C195E51B2A7C89DB912B545980F04235_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15351,7 +15351,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_mA6D1B574C195E51B
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_mDBB94C6CE2A3FFE82795EFE1A6B6342EFC66D888_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15424,7 +15424,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mDE2903D9589BF23E2613FADE173BCD57DE359907_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15433,7 +15433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mDE2903D9589BF23E261
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m9E36A74D430F5F32BA6C566789880A034D560B0C_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15441,7 +15441,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_m31FD70206C74508E891B9F65E2A6328CB3A3512A_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15449,7 +15449,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_mFF9786F5291E40312A65BCD6E26F795C4CA2AE38_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15457,7 +15457,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_m0821EE514FBB570F22CE24FAC1D1B6D07E615970_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15465,7 +15465,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_m7D1A54183A49FA2B6F348CB705DDF7703208B0C9_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15496,7 +15496,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F List_1_get_Item_mFD5D97CA5C03C6A02922AC7C3B602ED9CFF02C80_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15522,7 +15522,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_mECEB982CA0C9E2752F9B457E6A4715E607855706_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15550,7 +15550,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_m3B3401C35AD5EBA3BE50921CE548CE685C0673CB_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15586,7 +15586,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m97F0A0DE59E4B433D43713C79AB30159AD1070DA_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15599,7 +15599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_m88360AF8C42F5346B5C03152C582463F9D96C03C_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15643,7 +15643,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_m8C5D49AE5214064E219F34058780A19A269B380D_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15683,7 +15683,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m4DEA2F6F7C6B002D2A7066FA53286D29CFC578C2_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15703,7 +15703,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m4
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_m142EC89553700C16E4922EC18CD67F53821704EF_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15748,7 +15748,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m29E0105814DE89247E134DD02030DA53066E227B_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15759,7 +15759,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m29E0105814DE89247E134DD
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t3952C8609186F9913B746180DF4F9DED69428F42* List_1_AsReadOnly_mD55B699A181B09E470C94007B3466DA53230B09A_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15769,7 +15769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t3952C8609186F9913B74618
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mFBE5B24283EA17190886E8F4E259409B73577192_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15822,7 +15822,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mC50B4AC068DE7AA09A84854E534D01C297C197A6_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15835,7 +15835,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mC50B4AC068DE7AA0
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m500E6479EF784D632637EBBD108A54A94FE0970F_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15849,7 +15849,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m500E6479EF784D63
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_m91497277EB3FD213C59DF7EB8DA0D6CA00218215_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15870,7 +15870,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m9B62A5090AAB11E31247251E1BBC058190251259_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15893,7 +15893,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_mA05CB3D0A83C69511CD3902A03EEFA6E52CB1CAB_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15919,7 +15919,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mCA43C5CDD450323A8A5D09D8F397552AB298A15F_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1U5BU5D_tF5A9D2554289153924834E1CF8A537CE98FDAD0F* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15929,7 +15929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mCA43C5CDD450323A8A5D09D8F
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_mE6A0267507BD50D9493929D4E9F556EF4FE129D5_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15990,7 +15990,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m706D67457515EAB61E13DA60E56A9A1D3647192C_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1U5BU5D_tF5A9D2554289153924834E1CF8A537CE98FDAD0F* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16003,7 +16003,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m706D67457515EAB61E13DA60E
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_m0FEC9EF07CA3C75D6E9B9F5D0EA714D25A29056E_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16078,7 +16078,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_m5927EF0B50506DBBB8939E86282B04A7F64DE2F4_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, Predicate_1_t584F856B7621FDCA1F1935BCE04A193832BB08D6* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16089,7 +16089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_m5927EF0B50506DBBB8939E862
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F List_1_Find_mC9CAB8FF37018807EA543395C75FF7BB5328EEA6_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, Predicate_1_t584F856B7621FDCA1F1935BCE04A193832BB08D6* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16159,7 +16159,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* List_1_FindAll_m05287E3733BF3DB46D1F81653E2059469FF4C0E4_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, Predicate_1_t584F856B7621FDCA1F1935BCE04A193832BB08D6* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16232,7 +16232,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m7988DAF1CB359837429066908143CD6654E80658_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, Predicate_1_t584F856B7621FDCA1F1935BCE04A193832BB08D6* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16244,7 +16244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m7988DAF1CB359837429
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m8E08F155C57F8C3AB9FB3DFAFC653B5E752B14F4_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_startIndex, Predicate_1_t584F856B7621FDCA1F1935BCE04A193832BB08D6* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16258,7 +16258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m8E08F155C57F8C3AB9F
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m662FF6EE81B61D1559255DF4DAD47C37C3F077E5_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_t584F856B7621FDCA1F1935BCE04A193832BB08D6* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16361,7 +16361,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_mAFB2928341AB9038B2FFB2F63476AB949BB6A860_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, Action_1_t050C36DE2FAA7956E1C76201353F45BAA493253D* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16436,7 +16436,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t610A5C74CF8B0C2B2159B88BF817083567DAE77B List_1_GetEnumerator_mA94EBA5F398234FEF0AD559EDA96D48CA14EC03C_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16447,7 +16447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t610A5C74CF8B0C2B2159B88BF81708356
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m35607263B19B62547735B2B578A41E511E374EE5_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16460,7 +16460,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_m8177F83FAECCB3292E2F7CEFC9FFED467AD61B1E_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16473,7 +16473,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* List_1_GetRange_m329C9A3295326CE6B558583A4B65481901E4F9F2_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16536,7 +16536,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m0BC761646383B888BF92C2B3754B5DEB3E7F624E_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16549,7 +16549,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m0BC761646383B888BF92C
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_m8379DF034410006F6743290F11F1E198D707D5F9_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16575,7 +16575,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_mE8AAD730876BB2FAD1A3C23E780A1B9EA9421F35_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16640,7 +16640,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_mC19FD589B07A8F77090256BFBE7812141BE6C5E5_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16684,7 +16684,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_m0C0C351932906E53B2C2DB3311EDDE94B2CDBB8A_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16905,7 +16905,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m2059147553F51E490BBC9292456B939D8026D717_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16932,7 +16932,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_mD9DD52D8A180154026BF2B9CE88E043BEED3012A_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16957,7 +16957,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_m796D73B93098C2E20523691470B7BA9C3AC80176_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, Predicate_1_t584F856B7621FDCA1F1935BCE04A193832BB08D6* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17111,7 +17111,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_mAC8CAF6B10057A2A81F9CF6BE276FB46BA80F722_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17162,7 +17162,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_mA1EF87D52931F4EF3F98266D74095E07EEB0E02D_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17246,7 +17246,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mA848D9FB79E8186E703D8B3CA4E7A62FE7D99D42_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17257,7 +17257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mA848D9FB79E8186E703D8B3C
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m2E0BA7422E09511531F5BDDC99A1200A18AF432B_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17320,7 +17320,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mF23DCDDE0FB55BFF39460B1A181CA398C194BCF2_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17331,7 +17331,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mF23DCDDE0FB55BFF39460B1A181
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m04A23AC6C4A9148872D48558236BB6BB436F6087_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17343,7 +17343,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m04A23AC6C4A9148872D48558236
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mC6A2F82C903FF708A12A5DD2B656673D7474A7A9_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17407,7 +17407,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m25228C43ED8C858B49CF0672EC44A47595BB781D_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, Comparison_1_t7869F8067D3AC80CC23F04031CF612EEA08238A2* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17445,7 +17445,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_tF5A9D2554289153924834E1CF8A537CE98FDAD0F* List_1_ToArray_m992496D638AA7B542308FC8F587750BD81124F98_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17476,7 +17476,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_m2403078C79913DCAA0F9A02CB6C5E47BCB1FD637_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17505,7 +17505,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_mD61A419077A2D6046EBF8CFAFBE3D0DA928A161E_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, Predicate_1_t584F856B7621FDCA1F1935BCE04A193832BB08D6* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17566,7 +17566,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_m256AA69E152C857A914A7B51D32858089B768EC4_gshared (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17685,7 +17685,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mB0E34ACDE4A2578EE8C16BAF802703DFA454AB64_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17704,7 +17704,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mB0E34ACDE4A2578EE8C16BAF8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m9F21159408E6BD0900C00C64F5394D64F69ADC49_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17717,7 +17717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m9F21159408E6BD0900C00C64F5
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mE95FF61C0DA39963288742C9DA43AEB977F430A4_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17758,7 +17758,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m17F199ACC25344292F54AAE58E7DCF28512ADCD7_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17833,7 +17833,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m50E0FFE9A874D8B34B5F2F200EDD12FF19065DFC_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17844,7 +17844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m50E0FFE9A874D8B3
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_mDE7539DB7E997056DAA830D3FD13275FF1C7622B_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17917,7 +17917,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mC2A5EF1E9A0CEDBAD47B0F50AD5F046772792AA0_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17926,7 +17926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mC2A5EF1E9A0CEDBAD47
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m6082C40AD7584BE1646F4B6EF86412C37C4CF0DB_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17934,7 +17934,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_m74C069DB4DD9BC8ADAA5373E4D73A240A5BDA2ED_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17942,7 +17942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_mBF3E56E1A7C8A739AF39849D639BDCDEA8172BE5_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17950,7 +17950,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_m52B7025E6429178CED5B4D502B8BA6F1E858A1EF_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17958,7 +17958,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_m7A6BAF7584C78710316C538EFEBB843B74719F04_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17989,7 +17989,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 List_1_get_Item_m51CFC6737953B3BD2D80DF389A4187A71BB2C578_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18015,7 +18015,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m4016FE699A8A93A56C4652EDE0B36F9BC0DD5696_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18043,7 +18043,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_m52760347BE8EBB1AC39A1D8883A2031149E601D2_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18079,7 +18079,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m55F28F57E13D576AC26AB3F31AD94CE5244D3B93_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18092,7 +18092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_m4FBDD7C22E6C5DDAD2549B10F66F8DCADB7119EC_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18136,7 +18136,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_m45D740385338D5250C9443E6A6343AC48FBB1C43_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18176,7 +18176,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m3B4A6F14E8D8F9C6C3FA49E0EA2B8458C921FCFB_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18196,7 +18196,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m3
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_mD9A0EE6CBF9675A7D199A07870DB57F43BBE5281_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18241,7 +18241,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_mAC805CC5900DE6AB074EF4C192F8BA0484FE87BB_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18252,7 +18252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_mAC805CC5900DE6AB074EF4C
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_tF395A6CF521D3B1904BF5612765A3244A6E8EC6E* List_1_AsReadOnly_mEA18D419D119944D15AC2277770FA08F2CD41870_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18262,7 +18262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_tF395A6CF521D3B1904BF561
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m1B383F5736F79E76A7F5E4CD378155FA67C5CDA1_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18315,7 +18315,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m4E5E2A603E3C6AB468C96AEF9624E8278AA2BED5_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18328,7 +18328,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m4E5E2A603E3C6AB4
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mA7712BCDDB5FED40C2289F28FC92A062A3C440F3_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18342,7 +18342,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mA7712BCDDB5FED40
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_m8F3CC655E2CD37F6D1CFB8346A8D517323E31F71_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18363,7 +18363,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_mB7FD7DCFFA9AA551A8068B71EC0710025D71413F_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18386,7 +18386,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_m2AAB9FED4586105307297F30084B4DF5ACFE0E74_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18412,7 +18412,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m14C458086B18A5CC6ADA8BEA04AEC1490B48A408_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1U5BU5D_t657CB07CD331FCB1FB9E90C340E6CC5F8261422A* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18422,7 +18422,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m14C458086B18A5CC6ADA8BEA0
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_mDCF2F61A3F9CF3C8AD34E9647211D5FDC61FE9A0_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18483,7 +18483,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m38CB8545F0439460CE27AA41B465C0012B80453A_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1U5BU5D_t657CB07CD331FCB1FB9E90C340E6CC5F8261422A* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18496,7 +18496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m38CB8545F0439460CE27AA41B
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_mD4828964C51538B21A5383345283A52D01C0BC2E_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18571,7 +18571,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mF925A573401EE52BA8DC982B5D5F3BCF9D933DFA_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, Predicate_1_t86C2C8AFE88D4D9079368D8A0798C8A3C7D05022* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18582,7 +18582,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mF925A573401EE52BA8DC982B5
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 List_1_Find_m6DA2FC5D3C49560A3D40443DF82EB9B70715D77C_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, Predicate_1_t86C2C8AFE88D4D9079368D8A0798C8A3C7D05022* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18652,7 +18652,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* List_1_FindAll_mB8634721AACFDD0E250B147D7300550AFA5B161C_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, Predicate_1_t86C2C8AFE88D4D9079368D8A0798C8A3C7D05022* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18725,7 +18725,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m2BB7CC0A6D499505482152DA80D4AD39C9185048_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, Predicate_1_t86C2C8AFE88D4D9079368D8A0798C8A3C7D05022* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18737,7 +18737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m2BB7CC0A6D499505482
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mD93F2FEF08B8BEAA4BE56CBC6C22A3FC8B607B6D_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_startIndex, Predicate_1_t86C2C8AFE88D4D9079368D8A0798C8A3C7D05022* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18751,7 +18751,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mD93F2FEF08B8BEAA4BE
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mF3C95DB5A818DFF7E9258439155E339022371E13_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_t86C2C8AFE88D4D9079368D8A0798C8A3C7D05022* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18854,7 +18854,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_m9AA2D90B47C1179ED580538D14668C5207A92302_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, Action_1_t5C2D8E3975046AC15D7CD7D565B87BBC4D222FE5* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18929,7 +18929,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1FA633652A2EF0CFA78D609BA756D451294715ED List_1_GetEnumerator_mF9861C330E2AD3FBBCBEC7BE0543D1289FA70B16_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18940,7 +18940,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t1FA633652A2EF0CFA78D609BA756D4512
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mC332C3793F88D4A6AB3FE8B1C5066B99B9F7A984_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18953,7 +18953,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_m3520B4EF444D0D9168AC0F0BD3CC21EC6312B0D5_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18966,7 +18966,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* List_1_GetRange_m786C9B21FA87C27B7837664D0D3E45E399979607_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19029,7 +19029,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m3378AD2CBFB5501427A113C08B2FE4D4A919E37D_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19042,7 +19042,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m3378AD2CBFB5501427A11
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_mF65187DC64C62570BE0A77E3DE605630666D5030_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19068,7 +19068,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_m4FB04E1A929DBF3C6F7874C264DDF4546DC96912_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19133,7 +19133,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_mF2E87C21D96D405E45B49D8EA5861704699A17BF_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19177,7 +19177,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_m5261661D8651F1FFEEA18063216EA1989C88CCA3_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19398,7 +19398,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m0E2C5AAAD1CF8ADCD09AD18B30C0CCAD2A3EEB2A_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19425,7 +19425,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_m5858F42E6612FFF8DBBB32D141D2DD0DC38CBC7A_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19450,7 +19450,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_m9AFF2CD854B291B25FA1653AA3BC14D92634EB47_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, Predicate_1_t86C2C8AFE88D4D9079368D8A0798C8A3C7D05022* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19604,7 +19604,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_m87C84D9C52308470F74273C760B1904E8631AC87_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19655,7 +19655,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_mEF059540A6DFCB3089722DE61C3A4C4E11C64313_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19739,7 +19739,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m79A771306C42F8EFE2C509FFB8E9B2B01DE71652_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19750,7 +19750,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m79A771306C42F8EFE2C509FF
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m6D2699EAAF738759425B5C1BDD0A75D8C1FD14B2_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19813,7 +19813,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mBB7186D72D0E9EEDF26B5EE7AC641770B84581C8_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19824,7 +19824,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mBB7186D72D0E9EEDF26B5EE7AC6
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m040222FD3A712DBE12B78F7D605E0B16748A4666_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19836,7 +19836,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m040222FD3A712DBE12B78F7D605
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mF0B247C5F9EE990888E45AD51518C07119FEE7D2_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19900,7 +19900,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m30E5017B854FE429A71582544F911A6825899F67_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, Comparison_1_tF730D5DFBC4A0BD32A4CBBAAE61E10FC3574D412* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19938,7 +19938,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_t657CB07CD331FCB1FB9E90C340E6CC5F8261422A* List_1_ToArray_m9001FA462490E6AA3C9D4A62B514CD3E0C240B42_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19969,7 +19969,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_m94B5F4CF63280C5C179C3DA4E72EFF13D4C87264_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19998,7 +19998,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_m9D2072E29C5DB72C22981712319170EFE47EBCFA_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, Predicate_1_t86C2C8AFE88D4D9079368D8A0798C8A3C7D05022* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20059,7 +20059,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_m569233F3E7EC2AE494AA0BD3BCF367B045B54073_gshared (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20178,7 +20178,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m36C5F8ED3B356582275DB4CAED2A889A5BD0D11B_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20197,7 +20197,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_m36C5F8ED3B356582275DB4CAE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7CF3D772D8BD7B7BB83CD2EA9D2533C0EAACDCC1_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20210,7 +20210,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7CF3D772D8BD7B7BB83CD2EA9D
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7D27E5C1C2867236D63B228166E3CF6E0CFE4489_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20251,7 +20251,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mEB89347D4A12339F6D2A553A9CF419004D7433A7_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20326,7 +20326,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m38DA5E010304971679488D882771D11D7C489F3B_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20337,7 +20337,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m38DA5E0103049716
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_m1F89C4BEE31483D3B3845CB384F21FD39BAA905B_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20410,7 +20410,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m8E874F51D7F2C991E4CD86954EA66C82A298261D_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20419,7 +20419,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m8E874F51D7F2C991E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m3CAF96325E32BD67BA2A19E004C02CB6DA116224_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20427,7 +20427,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_m32FEFD3C362D4099C4BD6C3BD089F2C2E595846C_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20435,7 +20435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_mAF75906DB47EF99D61BD30BD2D5F9B30D99BAAE5_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20443,7 +20443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_m4508DEC00BAE36B27B3623371C6BB4195CCB9BAA_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20451,7 +20451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_m2C84B00F1219E5BEEF88235983AF369C15493015_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20482,7 +20482,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 List_1_get_Item_m90A5937667A2E888923535DEBBB2429DA2460D9D_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20508,7 +20508,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m5EA6F98FA711E6969C99E0F903088B3F1F7559CA_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20536,7 +20536,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_m3C95F6E281A99EE4E3CC55D10BC57A802D1AA573_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20572,7 +20572,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m936B1F0A2AE7F34312146290B1AB43D1418A5762_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20585,7 +20585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_m266A907AC48F11170468736FF14610DAF1C6198B_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20629,7 +20629,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_m25FD65B0283BA2CBFB3898E16825D705633106D9_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20669,7 +20669,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m00631DD19B124B633B1AB2A84E8B3F2E44B2F716_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20689,7 +20689,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m0
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_mED5143250C6DE18C5EF73128453DB80E58CD80A5_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20734,7 +20734,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m22521DB88248D97C75C0D64D4EBD3B3FA8C7CD29_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20745,7 +20745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m22521DB88248D97C75C0D64
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t6106888A39E321D5FC92C2D57138921665F5C2F8* List_1_AsReadOnly_m9DD81FDFE0A72B67EE4840F4D013D37255900152_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20755,7 +20755,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_t6106888A39E321D5FC92C2D
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m7943D24DDE8A02B7B82F9C2C11736FE0BF9560B0_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20808,7 +20808,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mC32A43DD8BF7AA262E99B332D70E08D027EFEF47_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20821,7 +20821,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_mC32A43DD8BF7AA26
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m046E68473A04BD8AAE830B3A7E262FAB5522D78D_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20835,7 +20835,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m046E68473A04BD8A
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_mB693D7A1FBD47B79BDD409E42689CE03DEAAAAD4_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20856,7 +20856,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m8A532D06FE5D1C6C059E0E2E16542FF393898DA3_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20879,7 +20879,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_m1218FCC02EAD163BF5363C0AB4B710A816453EE7_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20905,7 +20905,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m40AC63448CDA7F84E61245E86240439AA5694F4B_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1U5BU5D_t17E772AB557D16BF67F3DAF0438416DE2B08CDE9* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20915,7 +20915,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m40AC63448CDA7F84E61245E86
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_mC453DB58C80EE76E39EAFD795C750F77556DEF66_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20976,7 +20976,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m1DD6D03A5E7C950AB943DFEAADBA97BE7BA0C2DB_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1U5BU5D_t17E772AB557D16BF67F3DAF0438416DE2B08CDE9* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -20989,7 +20989,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_m1DD6D03A5E7C950AB943DFEAA
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_mF01B9C28623F4D19119B26EFC5A46BEE8233074C_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21064,7 +21064,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mE02370280C98D30A346B9E9F48C1564B42E355F2_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, Predicate_1_t287A7DD6DD0773E7005D0C2FB350248C0C4851BC* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21075,7 +21075,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mE02370280C98D30A346B9E9F4
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 List_1_Find_m3B7A5EB56679D71CBBFED355C49C200AA11D487D_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, Predicate_1_t287A7DD6DD0773E7005D0C2FB350248C0C4851BC* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21145,7 +21145,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* List_1_FindAll_m8DE7386CE3C365B898752BBA7BB1C01D7E7C4F8F_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, Predicate_1_t287A7DD6DD0773E7005D0C2FB350248C0C4851BC* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21218,7 +21218,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mE10BDC8A133B7977F7B7F4779477E9E911EDE0D7_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, Predicate_1_t287A7DD6DD0773E7005D0C2FB350248C0C4851BC* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21230,7 +21230,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mE10BDC8A133B7977F7B
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m56A3E1BE487444C902F70210763A1C863BC77D47_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_startIndex, Predicate_1_t287A7DD6DD0773E7005D0C2FB350248C0C4851BC* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21244,7 +21244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m56A3E1BE487444C902F
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m91C3BAEB14955AFEEAB4A10DF8467CA3978AF9B0_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_t287A7DD6DD0773E7005D0C2FB350248C0C4851BC* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21347,7 +21347,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_mE4976E345F9C173810FE2A90738084AF510B09A9_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, Action_1_t5DFB1CC87F544B6ACEF1C031804A79709CFB4B0C* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21422,7 +21422,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tD2B482D273D1123DBFA5B4D864EA524D4AF6EBB4 List_1_GetEnumerator_m3EAE960E7C5B64789383DFC0F515BA9E47D276D5_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21433,7 +21433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tD2B482D273D1123DBFA5B4D864EA524D4
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m1D0BA5214DC03324A0A7859F73E06E00F1F7E24A_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21446,7 +21446,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_m8894F455304EA8132AFA90170DC052828D0DAACA_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21459,7 +21459,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* List_1_GetRange_mD5124E48B81B8CAA53F41B3E6E44E4AE302D59AE_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21522,7 +21522,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_mBA9F36C0D95603F3EA8045BAB7C0ED3D10E5DB40_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21535,7 +21535,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_mBA9F36C0D95603F3EA804
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_m699833D7B42F21F5CD2EEC3CF661EB2C6398D116_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21561,7 +21561,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_m4EF78F107C6A691BACFBF795D9A0AAA55D3F2BB6_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21626,7 +21626,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_m80FBDE3D4212ACE701D65EC8C7A8240F23A277B3_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21670,7 +21670,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_mCE543904F18CA2786B59C054FFD4B3CC09A96724_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21891,7 +21891,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_mE06905503CB948F9CA4FBA39AF83D1B00BFD2121_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21918,7 +21918,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_m2622741C993C2A89DDA1681C9FAD74D4A1CACDE3_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21943,7 +21943,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_mC8FE3F2A17D40DFECC49C8820ED977677C073A50_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, Predicate_1_t287A7DD6DD0773E7005D0C2FB350248C0C4851BC* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22097,7 +22097,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_mA64AF40ACE3C87D8A3D16AAD9952F6878CC891DF_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22148,7 +22148,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_m39CF068F750AF7378D935BA321C1AB47E1C15C59_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22232,7 +22232,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m37246628711DD8D54B8AD36E96F8AB584B0AA6B3_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22243,7 +22243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m37246628711DD8D54B8AD36E
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m78E183AD251403C531EBD5F23998DB6533487DC6_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22306,7 +22306,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m435A298B407B556AE7347A4B85A8ACBCE9D4CF2C_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22317,7 +22317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m435A298B407B556AE7347A4B85A
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mF48F5C0804B152184F0F7834CB36394126652195_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22329,7 +22329,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mF48F5C0804B152184F0F7834CB3
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_mD597C4815ED7FD79E864B0DA7ED5224780331D6F_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22393,7 +22393,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m115B26E1DA3C1F135D133E744CF3902833054D1E_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, Comparison_1_tCCE0D335C920EB7EF8B73CCE58B7EF451C90F384* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22431,7 +22431,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_t17E772AB557D16BF67F3DAF0438416DE2B08CDE9* List_1_ToArray_mD9F419463AE97D4745A01E99069C7F3E7C2DEE55_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22462,7 +22462,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_mFECBAA5D3D7905B6D6B54C1F43D7C4AC5E21E4A5_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22491,7 +22491,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_m9264041130D93CD8DDE74F727D15811254F924C8_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, Predicate_1_t287A7DD6DD0773E7005D0C2FB350248C0C4851BC* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22552,7 +22552,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_m34C827DD2C9BD468B5B5ECD0273AC02781D61EC4_gshared (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22671,7 +22671,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mC9B7F5CD24A151C8EA53D39C20FFA75AA88E837D_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22690,7 +22690,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mC9B7F5CD24A151C8EA53D39C2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 11638
+// Method Definition Index: 11637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mB8C54367078261B6700895D2390C6057A7F1813B_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22703,7 +22703,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mB8C54367078261B6700895D239
 		return;
 	}
 }
-// Method Definition Index: 11639
+// Method Definition Index: 11638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mFC8BF1920D18C6A2BBF3829C1107FFC920746256_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22744,7 +22744,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 11640
+// Method Definition Index: 11639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m3027BFB2878D210F1D721E5C02B4A57FD1CFC5B4_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22819,7 +22819,7 @@ IL_0050:
 		return;
 	}
 }
-// Method Definition Index: 11641
+// Method Definition Index: 11640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m6931AC0873DD9ABD7A3676C6EBD9F61BBD702D6C_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22830,7 +22830,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Capacity_m6931AC0873DD9ABD
 		return L_1;
 	}
 }
-// Method Definition Index: 11642
+// Method Definition Index: 11641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Capacity_mDDD26493B14792EB71F3C2926F542E256CEB9CD1_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22903,7 +22903,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4291297FA91E97E1E6E47DCFD839CFC1AE52AE6C_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22912,7 +22912,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4291297FA91E97E1E6E
 		return L_0;
 	}
 }
-// Method Definition Index: 11644
+// Method Definition Index: 11643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFixedSize_m9AA1AF81467B1DC0F50AA4FD36D53C6887532464_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22920,7 +22920,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsFi
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11645
+// Method Definition Index: 11644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_ICollectionU3CTU3E_get_IsReadOnly_m8431E510385C4626C0D9D81889100C05789CEB63_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22928,7 +22928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_Generic_IColle
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11646
+// Method Definition Index: 11645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsReadOnly_mE9AE09526A38F1C9E3A638CA049A787BC5C137CB_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22936,7 +22936,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_get_IsRe
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11647
+// Method Definition Index: 11646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_get_IsSynchronized_mA0B7D7837C7D257E373252CFDF101B8DA1E63824_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22944,7 +22944,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_ICollection_ge
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11648
+// Method Definition Index: 11647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ICollection_get_SyncRoot_m5F2DB9CE838B6BEF151B18497D1E0EA66659C6D8_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22975,7 +22975,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 11649
+// Method Definition Index: 11648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B List_1_get_Item_m93351A05ABB9A3D97EFB0396D43297DE65CF8975_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23001,7 +23001,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 11650
+// Method Definition Index: 11649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m65887AF47B41672487F69995AF1503BC9E61763C_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23029,7 +23029,7 @@ IL_000e:
 		return;
 	}
 }
-// Method Definition Index: 11651
+// Method Definition Index: 11650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_IsCompatibleObject_mF42FF0DB3268B81FE6264923EEFC3D917D30F7B9_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23065,7 +23065,7 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11652
+// Method Definition Index: 11651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IList_get_Item_m5850EDE12C4E548F71A1F132131B5DA8402D1E48_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23078,7 +23078,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_ILis
 		return L_3;
 	}
 }
-// Method Definition Index: 11653
+// Method Definition Index: 11652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_set_Item_mE15DC6999DECE8F340447B550CE931E0BA874727_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23122,7 +23122,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Add_mB677339B3EE249F68B192499AB0208D49F824C18_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23162,7 +23162,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11655
+// Method Definition Index: 11654
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m9816B8B60F20483D0EDFAA6891D3CC6CA29A0219_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23182,7 +23182,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m9
 		return;
 	}
 }
-// Method Definition Index: 11656
+// Method Definition Index: 11655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_Add_m171AB9C913293E88DCBCF8592F60A1611296B9B7_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23227,7 +23227,7 @@ IL_0029:
 		return ((int32_t)il2cpp_codegen_subtract(L_6, 1));
 	}
 }
-// Method Definition Index: 11657
+// Method Definition Index: 11656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m23CC1FA44EA9F80F4C816EBE50D268B4042BD7CF_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeObject* ___0_collection, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23238,7 +23238,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddRange_m23CC1FA44EA9F80F4C816EB
 		return;
 	}
 }
-// Method Definition Index: 11658
+// Method Definition Index: 11657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_tA2AF7CABC5976AFEBEBE876C4CC0FDB8889FB3AC* List_1_AsReadOnly_m939D7E3C7DDA4DC07B146684E0DE838DED028E42_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23248,7 +23248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyCollection_1_tA2AF7CABC5976AFEBEBE876
 		return L_0;
 	}
 }
-// Method Definition Index: 11659
+// Method Definition Index: 11658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m64C9C409FB4F9629997CF7C2C53A9CA8C560B8BF_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, int32_t ___1_count, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___2_item, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23301,7 +23301,7 @@ IL_0027:
 		return L_10;
 	}
 }
-// Method Definition Index: 11660
+// Method Definition Index: 11659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m2ADFE6C5C2A1C8842F76C683D1D4F2581B750743_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23314,7 +23314,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m2ADFE6C5C2A1C884
 		return L_2;
 	}
 }
-// Method Definition Index: 11661
+// Method Definition Index: 11660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m31F7C17D77EAB74CECD786868D99408F2D993F4E_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___0_item, RuntimeObject* ___1_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23328,7 +23328,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_BinarySearch_m31F7C17D77EAB74C
 		return L_3;
 	}
 }
-// Method Definition Index: 11662
+// Method Definition Index: 11661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Clear_mBE3B54F5D5BBD388C7CE9FD0DCB9AA51F3B44858_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23349,7 +23349,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11663
+// Method Definition Index: 11662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m0F662D497F89F0F34DE87673878E2710E83966DD_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23372,7 +23372,7 @@ IL_0016:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11664
+// Method Definition Index: 11663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_System_Collections_IList_Contains_mAD8AC7F9754632D436C53CF2B4F8EA60C6B556F7_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23398,7 +23398,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11666
+// Method Definition Index: 11665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mCCF2DD791F23C55BB6FE90617D26B8709BB9CE18_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1U5BU5D_t53E4B19DEFE5018E887E05BA43D8F1A996A8A305* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23408,7 +23408,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mCCF2DD791F23C55BB6FE90617
 		return;
 	}
 }
-// Method Definition Index: 11667
+// Method Definition Index: 11666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_ICollection_CopyTo_m6A04F68777A2E5BF5868126D6D5006DA1FDFEF89_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeArray* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23469,7 +23469,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 11668
+// Method Definition Index: 11667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mE194C97713609755A87587F254C6711C0E36BA92_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1U5BU5D_t53E4B19DEFE5018E887E05BA43D8F1A996A8A305* ___0_array, int32_t ___1_arrayIndex, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23482,7 +23482,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_CopyTo_mE194C97713609755A87587F25
 		return;
 	}
 }
-// Method Definition Index: 11669
+// Method Definition Index: 11668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_EnsureCapacity_m102FFF1E567213E1A8C3F1DA3470BE04C50758C6_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_min, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23557,7 +23557,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 11670
+// Method Definition Index: 11669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mBECB5F54198043DB5F9B76D25E9287DD848A902A_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, Predicate_1_tE79DAB48183D125FDA05302AC4F6D7005F26BA0D* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23568,7 +23568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Exists_mBECB5F54198043DB5F9B76D25
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11671
+// Method Definition Index: 11670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B List_1_Find_m72E30611CA57F344826972E1F0D6DB9426E8533A_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, Predicate_1_tE79DAB48183D125FDA05302AC4F6D7005F26BA0D* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23638,7 +23638,7 @@ IL_0032:
 		return L_14;
 	}
 }
-// Method Definition Index: 11672
+// Method Definition Index: 11671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* List_1_FindAll_m6EA64743A690BAC18C013BD39F6502FD79DC5872_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, Predicate_1_tE79DAB48183D125FDA05302AC4F6D7005F26BA0D* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23711,7 +23711,7 @@ IL_003d:
 		return L_16;
 	}
 }
-// Method Definition Index: 11673
+// Method Definition Index: 11672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m62BF77D9293D530E40CF999A0D64F9BE890F0213_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, Predicate_1_tE79DAB48183D125FDA05302AC4F6D7005F26BA0D* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23723,7 +23723,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m62BF77D9293D530E40C
 		return L_2;
 	}
 }
-// Method Definition Index: 11674
+// Method Definition Index: 11673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mD99A1CBAA028E7972FFCAAF4D56699AAAB253064_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_startIndex, Predicate_1_tE79DAB48183D125FDA05302AC4F6D7005F26BA0D* ___1_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23737,7 +23737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_mD99A1CBAA028E7972FF
 		return L_4;
 	}
 }
-// Method Definition Index: 11675
+// Method Definition Index: 11674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_FindIndex_m272104B18F6E1032C501B210093A273C53415389_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_startIndex, int32_t ___1_count, Predicate_1_tE79DAB48183D125FDA05302AC4F6D7005F26BA0D* ___2_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23840,7 +23840,7 @@ IL_004d:
 		return (-1);
 	}
 }
-// Method Definition Index: 11676
+// Method Definition Index: 11675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_mCA4EC58EC5618519A8B25A43FCC8838795739164_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, Action_1_tDE1E29231D80DBE8999B07EE287B877AA9F74AAC* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23915,7 +23915,7 @@ IL_004b:
 		return;
 	}
 }
-// Method Definition Index: 11677
+// Method Definition Index: 11676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t049A234284DC55295A7A7F5DEBAB83400C02EF10 List_1_GetEnumerator_m3E2B996828DFB52EC30DF56C481B9BF2444C8619_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23926,7 +23926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t049A234284DC55295A7A7F5DEBAB83400
 		return L_0;
 	}
 }
-// Method Definition Index: 11678
+// Method Definition Index: 11677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mEC115D1EAB4715D57802E7B36986A0BE9870C1CC_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23939,7 +23939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_Gene
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11679
+// Method Definition Index: 11678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnumerable_GetEnumerator_mC5BCD9224BB656ABC633942C604C1F3011CA539A_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23952,7 +23952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_System_Collections_IEnu
 		return (RuntimeObject*)L_2;
 	}
 }
-// Method Definition Index: 11680
+// Method Definition Index: 11679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* List_1_GetRange_mC448F73EAA0AEEA78AA85F590CE06374615F0087_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24015,7 +24015,7 @@ IL_0027:
 		return L_14;
 	}
 }
-// Method Definition Index: 11681
+// Method Definition Index: 11680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m7573100E37F636AA323ACBAA64EB4ED2E61C3C17_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24028,7 +24028,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_IndexOf_m7573100E37F636AA323AC
 		return L_3;
 	}
 }
-// Method Definition Index: 11682
+// Method Definition Index: 11681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_System_Collections_IList_IndexOf_mEAC6FEF650DB40CDE773E64B8223276C6853A468_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24054,7 +24054,7 @@ IL_0015:
 		return (-1);
 	}
 }
-// Method Definition Index: 11683
+// Method Definition Index: 11682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Insert_mECF5C5A439AFB6BC1890D0B8C8166EEFD9E6469A_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24119,7 +24119,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 11684
+// Method Definition Index: 11683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Insert_m7C70E2804B4A60EF28D4777524A0014D841EB176_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, RuntimeObject* ___1_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24163,7 +24163,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11685
+// Method Definition Index: 11684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_InsertRange_m88C09C6E9D87E99D68EE41F31EC62C36E6F80A0E_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, RuntimeObject* ___1_collection, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24384,7 +24384,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 11686
+// Method Definition Index: 11685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_mB3A04864F34C545572B8DA9770B3030F4D1287AB_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24411,7 +24411,7 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 11687
+// Method Definition Index: 11686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_System_Collections_IList_Remove_m6BEBFDE3C1A9AB3FD3AFFAD1FA530121E7842607_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24436,7 +24436,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 11688
+// Method Definition Index: 11687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_RemoveAll_mC7E2C4E9A609700094DFB79A985381D064F7F662_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, Predicate_1_tE79DAB48183D125FDA05302AC4F6D7005F26BA0D* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24590,7 +24590,7 @@ IL_00ad:
 		return ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
 	}
 }
-// Method Definition Index: 11689
+// Method Definition Index: 11688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveAt_m71BF9A93B16C94DAE42CBA18FE8C6B75C95BA383_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24641,7 +24641,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 11690
+// Method Definition Index: 11689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_RemoveRange_m738875BEC3B65F427144AEE3AC98C3C79593A3FA_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24725,7 +24725,7 @@ IL_008d:
 		return;
 	}
 }
-// Method Definition Index: 11691
+// Method Definition Index: 11690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mBC38B4C2CC0D1FB42B47C3EE8A110A95DAE39A43_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24736,7 +24736,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_mBC38B4C2CC0D1FB42B47C3EE
 		return;
 	}
 }
-// Method Definition Index: 11692
+// Method Definition Index: 11691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Reverse_m88CB953C252AF9B4F49B7C43D7C1C4E577A420FD_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24799,7 +24799,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 11693
+// Method Definition Index: 11692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m488693A59689ADE273E14CE4B2146BA8A370900C_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24810,7 +24810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m488693A59689ADE273E14CE4B21
 		return;
 	}
 }
-// Method Definition Index: 11694
+// Method Definition Index: 11693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m85D124457063E4D04D14FB14C4B985CABAE80BE4_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeObject* ___0_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24822,7 +24822,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m85D124457063E4D04D14FB14C4B
 		return;
 	}
 }
-// Method Definition Index: 11695
+// Method Definition Index: 11694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m2D98CF154519B9150999315E4F343A86F2BC1A4B_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, int32_t ___0_index, int32_t ___1_count, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24886,7 +24886,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 11696
+// Method Definition Index: 11695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_Sort_m0431840A3ACB18BC294BADB738C3C423692EFAE9_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, Comparison_1_t77AFB851506E04340FDFEB310273E413D7D7386A* ___0_comparison, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24924,7 +24924,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 11697
+// Method Definition Index: 11696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OVRTask_1U5BU5D_t53E4B19DEFE5018E887E05BA43D8F1A996A8A305* List_1_ToArray_mF63C9F5AEC0B93C16B5D5FE2483A929B6D09F484_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24955,7 +24955,7 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 11698
+// Method Definition Index: 11697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_TrimExcess_m23E0B732CF640E6FBAA70AF552D69BCB6F68B42E_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24984,7 +24984,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 11699
+// Method Definition Index: 11698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_TrueForAll_m954F0A1D2783C57E60E997C39B009F751FD442DB_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, Predicate_1_tE79DAB48183D125FDA05302AC4F6D7005F26BA0D* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25045,7 +25045,7 @@ IL_0027:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 11700
+// Method Definition Index: 11699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_AddEnumerable_m17B3EEA11E3DB8395939FDBA94AF246EAD7C09DC_gshared (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25164,7 +25164,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 11701
+// Method Definition Index: 11700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mEA7DEEB901A17BE314A370D0E867F73B899871E1_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25178,7 +25178,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__cctor_mEA7DEEB901A17BE314A370D0E
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m45DE9EFB028C9C39ADA4D57A68069522838D1A36_gshared_inline (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25218,7 +25218,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m29AB61F0F7B4DB5FB69727C41550D85A9060E3B0_gshared_inline (List_1_t28644C214E6CEA3FF2C04FF0EEAD30986C1D2121* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25241,7 +25241,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m309609E40AA
 	typedef void (*FunctionPointerType) (RuntimeObject*, OVRTask_1_t4686029C8B073ABDDD6E12ADC3AC17A78BB4E949, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mAE072B9B0FBE8E6106F98E2464018E5E99716688_gshared_inline (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25281,7 +25281,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m52CDFFA3784A4083DDF352F60AD0874CADED3DAA_gshared_inline (List_1_tE5927796DAC87BC993A33D1459488D19AECBBFAF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25304,7 +25304,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m2CEFCB1D3DF
 	typedef void (*FunctionPointerType) (RuntimeObject*, OVRTask_1_t4ED7A55B51843EF9A6EBABD3015872287464FA21, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mC0071AB96686AA6FD24F1E14B6EDD93E269895C7_gshared_inline (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25344,7 +25344,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m5D5BC0CED5B048DCDFED34643D4DA1DDF526D041_gshared_inline (List_1_t9F724BD8CD87AE0D962CCBA82C60A68F6F7227DD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25367,7 +25367,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m385D81A28A2
 	typedef void (*FunctionPointerType) (RuntimeObject*, OVRTask_1_tAC673AF1222FA88E735D81F536FA72E5986A8CBF, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m3F9CDB6725DF1F6C52ADA86E72E30019CD1B5732_gshared_inline (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25407,7 +25407,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mA152EB2D0024B822DD72A50C879986415A8BF3B0_gshared_inline (List_1_tE9448E5B7ECA6BC3200413881AC18E6D089CBFC6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25430,7 +25430,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m80BDBE96FB5
 	typedef void (*FunctionPointerType) (RuntimeObject*, OVRTask_1_tC6910C3FD8F2502548964AC28387602A9C05515B, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m994C62D67CF86B418F307DF7DBC591E8AD058837_gshared_inline (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25470,7 +25470,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mED43920F4F9F51D2BA5D82C71131DE1BF6392879_gshared_inline (List_1_t7D0C2B83CF548701A27AE4DB708CDA852886409A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25493,7 +25493,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m9DD9EC91587
 	typedef void (*FunctionPointerType) (RuntimeObject*, OVRTask_1_tAF5413F2901FDD0987C924E6A3573C1FFEC4AFB9, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m8C5D49AE5214064E219F34058780A19A269B380D_gshared_inline (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25533,7 +25533,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mDE2903D9589BF23E2613FADE173BCD57DE359907_gshared_inline (List_1_t80474A6FA7F478B01551DF7CB190A1C0C3A04EA9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25556,7 +25556,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mC7BCEE17CD0
 	typedef void (*FunctionPointerType) (RuntimeObject*, OVRTask_1_tD95805799307F688305061F3B1C7C000D165A02F, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m45D740385338D5250C9443E6A6343AC48FBB1C43_gshared_inline (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25596,7 +25596,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mC2A5EF1E9A0CEDBAD47B0F50AD5F046772792AA0_gshared_inline (List_1_t0C85D1FB294817A7EB9E4EAF175C0F91B568A3F1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25619,7 +25619,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m63E73D2A4A8
 	typedef void (*FunctionPointerType) (RuntimeObject*, OVRTask_1_t574D93A662594FDA565B4ADE2EA77FB85FBEE5F9, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m25FD65B0283BA2CBFB3898E16825D705633106D9_gshared_inline (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25659,7 +25659,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m8E874F51D7F2C991E4CD86954EA66C82A298261D_gshared_inline (List_1_t32C3B5ECA09125DA672273FC52A9B0377434F5C8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25682,7 +25682,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m6E70C4DFC40
 	typedef void (*FunctionPointerType) (RuntimeObject*, OVRTask_1_t49C867310154D0780C99F3DC22F32F9CC4AF53A3, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11654
+// Method Definition Index: 11653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mB677339B3EE249F68B192499AB0208D49F824C18_gshared_inline (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, OVRTask_1_t3D3407ACB2498675C0BA86EA95A0555717E8569B ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -25722,7 +25722,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11643
+// Method Definition Index: 11642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4291297FA91E97E1E6E47DCFD839CFC1AE52AE6C_gshared_inline (List_1_t5FDD1D27738EF938F42FB7514920F8029427C1D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
