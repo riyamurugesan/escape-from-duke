@@ -1,4 +1,6 @@
 # Escape from Duke
 
+[Group Project Report](https://docs.google.com/document/d/1_VqH9Sc-891l7SuwoEjlQFhrs2CxD5ks-3zE0ciA0c0/edit?usp=sharing)
+
 Our previous repository (before merge conflict and corruption):
 https://github.com/emkunz/escape-room-assgn-6
