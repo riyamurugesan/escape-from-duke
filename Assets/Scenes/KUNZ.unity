@@ -2854,6 +2854,32 @@ Transform:
   m_Children: []
   m_Father: {fileID: 388241342}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &345581746 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -856336519961356618, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
+  m_PrefabInstance: {fileID: 1760126792}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &345581750
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 345581746}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.028681181, y: 0.002144184, z: 0.14169933}
+  m_Center: {x: 0.000000014901161, y: -0.0000000055879354, z: 0.00000028312206}
 --- !u!1 &348826785
 GameObject:
   m_ObjectHideFlags: 0
@@ -5341,6 +5367,7 @@ GameObject:
   - component: {fileID: 618225911}
   - component: {fileID: 618225910}
   - component: {fileID: 618225909}
+  - component: {fileID: 618225915}
   m_Layer: 7
   m_Name: T paper (6)
   m_TagString: Untagged
@@ -5493,6 +5520,28 @@ Transform:
   - {fileID: 1463453718}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 20.513, z: 0}
+--- !u!114 &618225915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 618225908}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1bc992571301d4a9602ac95ef4c71a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.GrabInteractable
+  _interactorFilters: []
+  _maxInteractors: -1
+  _maxSelectingInteractors: -1
+  _data: {fileID: 0}
+  _pointableElement: {fileID: 0}
+  _rigidbody: {fileID: 0}
+  _grabSource: {fileID: 0}
+  _useClosestPointAsGrabSource: 0
+  _releaseDistance: 0
+  _resetGrabOnGrabsUpdated: 1
 --- !u!1 &622520453
 GameObject:
   m_ObjectHideFlags: 0
@@ -6091,15 +6140,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4219ee56e628c4a499adc2430a9e25ea, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.042
+      value: 0.04
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4219ee56e628c4a499adc2430a9e25ea, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.611
+      value: 0.66
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4219ee56e628c4a499adc2430a9e25ea, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.004
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 4219ee56e628c4a499adc2430a9e25ea, type: 3}
       propertyPath: m_LocalRotation.w
@@ -6923,33 +6972,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 944427257}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &809552809 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: -1749435016463932502, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
-  m_PrefabInstance: {fileID: 1760126792}
-  m_PrefabAsset: {fileID: 0}
---- !u!64 &809552813
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 809552809}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -1116444134294172880, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
 --- !u!1 &816253339
 GameObject:
   m_ObjectHideFlags: 0
@@ -7183,7 +7205,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9a824d285a6184cba8507bc1d21e8f10, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.665
+      value: 0.66
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 9a824d285a6184cba8507bc1d21e8f10, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7736,6 +7758,7 @@ GameObject:
   - component: {fileID: 870469874}
   - component: {fileID: 870469873}
   - component: {fileID: 870469872}
+  - component: {fileID: 870469878}
   m_Layer: 7
   m_Name: T paper
   m_TagString: Untagged
@@ -7888,6 +7911,28 @@ Transform:
   - {fileID: 47982986}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &870469878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 870469871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1bc992571301d4a9602ac95ef4c71a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.GrabInteractable
+  _interactorFilters: []
+  _maxInteractors: -1
+  _maxSelectingInteractors: -1
+  _data: {fileID: 0}
+  _pointableElement: {fileID: 0}
+  _rigidbody: {fileID: 0}
+  _grabSource: {fileID: 0}
+  _useClosestPointAsGrabSource: 0
+  _releaseDistance: 0
+  _resetGrabOnGrabsUpdated: 1
 --- !u!1 &882196857
 GameObject:
   m_ObjectHideFlags: 0
@@ -7964,6 +8009,7 @@ GameObject:
   - component: {fileID: 892292975}
   - component: {fileID: 892292974}
   - component: {fileID: 892292973}
+  - component: {fileID: 892292979}
   m_Layer: 7
   m_Name: T paper (3)
   m_TagString: Untagged
@@ -8116,6 +8162,28 @@ Transform:
   - {fileID: 1570856750}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 27.983, z: 0}
+--- !u!114 &892292979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892292972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1bc992571301d4a9602ac95ef4c71a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.GrabInteractable
+  _interactorFilters: []
+  _maxInteractors: -1
+  _maxSelectingInteractors: -1
+  _data: {fileID: 0}
+  _pointableElement: {fileID: 0}
+  _rigidbody: {fileID: 0}
+  _grabSource: {fileID: 0}
+  _useClosestPointAsGrabSource: 0
+  _releaseDistance: 0
+  _resetGrabOnGrabsUpdated: 1
 --- !u!1 &893971568
 GameObject:
   m_ObjectHideFlags: 0
@@ -9349,7 +9417,7 @@ Transform:
   m_GameObject: {fileID: 1096706120}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.49259, y: -0.466, z: -0.5}
+  m_LocalPosition: {x: 0.49259, y: -0.45, z: -0.5}
   m_LocalScale: {x: 7.4150033, y: 0.7212328, z: 7.6274}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11697,6 +11765,7 @@ GameObject:
   - component: {fileID: 1433717897}
   - component: {fileID: 1433717896}
   - component: {fileID: 1433717895}
+  - component: {fileID: 1433717901}
   m_Layer: 7
   m_Name: T paper (2)
   m_TagString: Untagged
@@ -11849,6 +11918,28 @@ Transform:
   - {fileID: 451919212}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 27.983, z: 0}
+--- !u!114 &1433717901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1433717894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1bc992571301d4a9602ac95ef4c71a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.GrabInteractable
+  _interactorFilters: []
+  _maxInteractors: -1
+  _maxSelectingInteractors: -1
+  _data: {fileID: 0}
+  _pointableElement: {fileID: 0}
+  _rigidbody: {fileID: 0}
+  _grabSource: {fileID: 0}
+  _useClosestPointAsGrabSource: 0
+  _releaseDistance: 0
+  _resetGrabOnGrabsUpdated: 1
 --- !u!1 &1440955804
 GameObject:
   m_ObjectHideFlags: 0
@@ -13014,6 +13105,10 @@ PrefabInstance:
       propertyPath: m_Radius
       value: 0.18
       objectReference: {fileID: 0}
+    - target: {fileID: 14300000, guid: ce816f2e6abb0504092c23ed9b970dfd, type: 3}
+      propertyPath: m_Center.y
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -13637,6 +13732,7 @@ GameObject:
   - component: {fileID: 1592180743}
   - component: {fileID: 1592180742}
   - component: {fileID: 1592180741}
+  - component: {fileID: 1592180747}
   m_Layer: 7
   m_Name: T paper (4)
   m_TagString: Untagged
@@ -13789,6 +13885,28 @@ Transform:
   - {fileID: 1229961549}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -1.287, z: 0}
+--- !u!114 &1592180747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592180740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1bc992571301d4a9602ac95ef4c71a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.GrabInteractable
+  _interactorFilters: []
+  _maxInteractors: -1
+  _maxSelectingInteractors: -1
+  _data: {fileID: 0}
+  _pointableElement: {fileID: 0}
+  _rigidbody: {fileID: 0}
+  _grabSource: {fileID: 0}
+  _useClosestPointAsGrabSource: 0
+  _releaseDistance: 0
+  _resetGrabOnGrabsUpdated: 1
 --- !u!1 &1593997103
 GameObject:
   m_ObjectHideFlags: 0
@@ -14774,7 +14892,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: c29066ecdf3253f4dbaddb419bd58659, type: 2}
     - target: {fileID: 5050098472365915512, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.176
+      value: -0.162
       objectReference: {fileID: 0}
     - target: {fileID: 5433737477434829810, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -14872,6 +14990,9 @@ PrefabInstance:
       insertIndex: 34
       addedObject: {fileID: 860543683}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -856336519961356618, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 345581750}
     - targetCorrespondingSourceObject: {fileID: 3890841676859953670, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1760126805}
@@ -14899,9 +15020,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7887587906704532359, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1433534008}
-    - targetCorrespondingSourceObject: {fileID: -1749435016463932502, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 809552813}
     - targetCorrespondingSourceObject: {fileID: -1828743379076027841, guid: 5fa17951bc717ee468ffc664d9d79c06, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1760126802}
@@ -15898,6 +16016,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4998135081517702527, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Screen
+      objectReference: {fileID: 0}
+    - target: {fileID: 7180855257155924113, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button1
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855257155924116, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: number
       value: 1
@@ -15986,6 +16112,10 @@ PrefabInstance:
       propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
       value: 1801810542
       objectReference: {fileID: 0}
+    - target: {fileID: 7180855257811819492, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button9
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855257811819513, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -15998,6 +16128,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0af326f1b9010f944875892c7bbb5c84, type: 2}
+    - target: {fileID: 7180855257844156579, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button6
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855257844156582, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: number
       value: 6
@@ -16022,10 +16156,18 @@ PrefabInstance:
       propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
       value: 1801810542
       objectReference: {fileID: 0}
+    - target: {fileID: 7180855258290077796, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button0
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855258290077817, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0af326f1b9010f944875892c7bbb5c84, type: 2}
+    - target: {fileID: 7180855258321628677, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button#
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855258321628698, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -16054,6 +16196,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0af326f1b9010f944875892c7bbb5c84, type: 2}
+    - target: {fileID: 7180855258470307287, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button*
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855258477825185, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: number
       value: 5
@@ -16062,6 +16208,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0af326f1b9010f944875892c7bbb5c84, type: 2}
+    - target: {fileID: 7180855258477825198, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button5
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855258625915328, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: Correct
       value: 123
@@ -16078,14 +16228,26 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 1df769a0a2fd8f24b8f30086d81d0afd, type: 2}
+    - target: {fileID: 7180855258625915341, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Base
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855258656547091, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: number
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7180855258656547096, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button8
       objectReference: {fileID: 0}
     - target: {fileID: 7180855258656547101, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0af326f1b9010f944875892c7bbb5c84, type: 2}
+    - target: {fileID: 7180855258711657744, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button4
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855258711657749, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -16116,7 +16278,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7180855258872658345, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.963573
+      value: -4.013135
       objectReference: {fileID: 0}
     - target: {fileID: 7180855258872658345, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: m_LocalRotation.w
@@ -16149,6 +16311,10 @@ PrefabInstance:
     - target: {fileID: 7180855258872658346, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: m_Name
       value: KeyPad 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7180855258878127065, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button3
       objectReference: {fileID: 0}
     - target: {fileID: 7180855258878127068, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: number
@@ -16238,6 +16404,10 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 7180855259087050969, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button2
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855259087050972, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: number
       value: 2
@@ -16314,6 +16484,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 0af326f1b9010f944875892c7bbb5c84, type: 2}
+    - target: {fileID: 7180855259244615871, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
+      propertyPath: m_TagString
+      value: Button7
+      objectReference: {fileID: 0}
     - target: {fileID: 7180855259247116653, guid: 3746a92b9db103d4883100bbd4232c72, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -17817,6 +17991,7 @@ GameObject:
   - component: {fileID: 2010909787}
   - component: {fileID: 2010909786}
   - component: {fileID: 2010909785}
+  - component: {fileID: 2010909791}
   m_Layer: 7
   m_Name: T paper (5)
   m_TagString: Untagged
@@ -17969,6 +18144,28 @@ Transform:
   - {fileID: 2101659829}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -1.287, z: 0}
+--- !u!114 &2010909791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010909784}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1bc992571301d4a9602ac95ef4c71a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.GrabInteractable
+  _interactorFilters: []
+  _maxInteractors: -1
+  _maxSelectingInteractors: -1
+  _data: {fileID: 0}
+  _pointableElement: {fileID: 0}
+  _rigidbody: {fileID: 0}
+  _grabSource: {fileID: 0}
+  _useClosestPointAsGrabSource: 0
+  _releaseDistance: 0
+  _resetGrabOnGrabsUpdated: 1
 --- !u!1 &2013440159
 GameObject:
   m_ObjectHideFlags: 0
@@ -18130,6 +18327,14 @@ PrefabInstance:
       propertyPath: m_Radius
       value: 0.08
       objectReference: {fileID: 0}
+    - target: {fileID: 3903482225804038116, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3903482226883268838, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4148778239110795873, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_Name
       value: '[BuildingBlock] OVRComprehensiveInteractionRig'
@@ -18140,7 +18345,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4397664628265918113, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.038
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4397664628265918113, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -18460,6 +18665,7 @@ GameObject:
   - component: {fileID: 2080095725}
   - component: {fileID: 2080095724}
   - component: {fileID: 2080095723}
+  - component: {fileID: 2080095729}
   m_Layer: 7
   m_Name: T paper (1)
   m_TagString: Untagged
@@ -18612,6 +18818,28 @@ Transform:
   - {fileID: 348826786}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -29.485, z: 0}
+--- !u!114 &2080095729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2080095722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a1bc992571301d4a9602ac95ef4c71a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.GrabInteractable
+  _interactorFilters: []
+  _maxInteractors: -1
+  _maxSelectingInteractors: -1
+  _data: {fileID: 0}
+  _pointableElement: {fileID: 0}
+  _rigidbody: {fileID: 0}
+  _grabSource: {fileID: 0}
+  _useClosestPointAsGrabSource: 0
+  _releaseDistance: 0
+  _resetGrabOnGrabsUpdated: 1
 --- !u!1 &2085975946
 GameObject:
   m_ObjectHideFlags: 0
